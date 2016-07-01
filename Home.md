@@ -11,12 +11,14 @@ At the moment
 
 Database sample  
 los17  
-##1.1 `sudo service apache2 start`  
+##1.1 Start apache  
+`sudo service apache2 start`  
 
-##1.2 Es muy importante cambiar la configuracion del archivo /etc/apache2/apache2.conf  
+##1.2 Set apache time  
+file /etc/apache2/apache2.conf  
 la linea que se cambia  
 Timeout 300  
 
 se cambia por: Timeout 6000000  
 
-##1.3 
+##1.3 run reparaheader  :walking: 

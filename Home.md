@@ -1,4 +1,5 @@
 Welcome to the EvoMining wiki!
+![EvoMining.image](https://github.com/nselem/EvoMining/blob/master/EvoMining.png)
 From our Dockerfile image
 docker build -t evomining .
 

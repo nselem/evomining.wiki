@@ -25,6 +25,6 @@ se cambia por: Timeout 6000000
 Edit globals
 `$GENOMES="los17"`  
 run reparaheader  :walking: 
-`perl reparaHEADER.pl`
+`perl reparaHEADER.pl`  
 http://localhost/html/evoMining/indexORIG.html#
 

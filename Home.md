@@ -27,5 +27,7 @@ Edit globals
 run reparaheader  :walking: 
 `perl reparaHEADER.pl`  
 On your browser go to:
-http://localhost/html/evoMining/indexORIG.html#
+http://localhost/html/evoMining/indexORIG.html#  
+
+
 

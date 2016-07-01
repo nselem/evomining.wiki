@@ -26,5 +26,6 @@ Edit globals
 `$GENOMES="los17"`  
 run reparaheader  :walking: 
 `perl reparaHEADER.pl`  
+On your browser go to:
 http://localhost/html/evoMining/indexORIG.html#
 

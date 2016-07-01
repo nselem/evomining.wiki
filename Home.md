@@ -21,4 +21,6 @@ Timeout 300
 
 se cambia por: Timeout 6000000  
 
-##1.3 run reparaheader  :walking: 
+##1.3 Setdatabases  
+Edit globals
+run reparaheader  :walking: 

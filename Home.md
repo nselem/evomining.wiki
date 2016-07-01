@@ -9,5 +9,14 @@ At the moment
 #1 Run evomining image
  `docker run -i -t -v /home/nelly/GIT/EvoMining/:/var/www/html -p 80:80 newevomining /bin/bash`
 
-Database sample
-los17
+Database sample  
+los17  
+##1.1 `sudo service apache2 start`  
+
+##1.2 Es muy importante cambiar la configuracion del archivo /etc/apache2/apache2.conf  
+la linea que se cambia  
+Timeout 300  
+
+se cambia por: Timeout 6000000  
+
+##1.3 

@@ -23,5 +23,7 @@ se cambia por: Timeout 6000000
 
 ##1.3 Setdatabases  
 Edit globals
-`$GENOMES="los17"`
+`$GENOMES="los17"`  
 run reparaheader  :walking: 
+`perl reparaHEADER.pl`
+

@@ -1,3 +1,5 @@
+#Central pathway database construction.  
+
 Central paths headers
 >SUBSYSTEM|Family number|Function_querynumber|Organism or comment  
 
@@ -13,7 +15,8 @@ Each family may have many queries, only one hit query relationship will be shown
 Function explains the function of the family.  
 querynumber a unique consecutive identifier.  
   
-### Organism or comment  n
+### Organism or comment 
+Organism name or comment.  
 
 ##Example  
 >3PGA_AMINOACIDS|1|Phosphoglyceratedehydrogenase1|Cglu  

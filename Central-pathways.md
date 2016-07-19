@@ -3,19 +3,19 @@
 Central paths headers
 >SUBSYSTEM|Family number|Function_querynumber|Organism or comment  
 
-### SUBSYSTEM    
+#### SUBSYSTEM    
 Defines grey lines. 
 Each subsystem may have many Family numbers   
 
-### Family number 
+#### Family number 
 Defines columns on heatplot 
 Each family may have many queries, only one hit query relationship will be shown at the heatplot i.e. only non redundant hits will be considered.  
   
-### Function_querynumber  
+#### Function_querynumber  
 Function explains the function of the family.  
 querynumber a unique consecutive identifier.  
   
-### Organism or comment 
+#### Organism or comment 
 Organism name or comment.  
 
 ##Example  

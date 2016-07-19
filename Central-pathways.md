@@ -14,10 +14,15 @@ Each family may have many queries, only one hit query relationship will be shown
 #### Function_querynumber  
 Function explains the function of the family.  
 querynumber a unique consecutive identifier.  
+
   
 #### Organism or comment 
 Organism name or comment.  
 
 ##Example  
 >3PGA_AMINOACIDS|1|Phosphoglyceratedehydrogenase1|Cglu  
+
+To do 
+[] Construct a small test Database with Streptomyces and Corynebacyerium
+[] Test if a family uses all queries and not just the first one.
 

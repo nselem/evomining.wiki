@@ -22,7 +22,7 @@ Organism name or comment.
 ##Example  
 >3PGA_AMINOACIDS|1|Phosphoglyceratedehydrogenase1|Cglu  
 
-To do 
+To do  
 [] Construct a small test Database with Streptomyces and Corynebacyerium  
 [] Test if a family uses all queries and not just the first one.  
 

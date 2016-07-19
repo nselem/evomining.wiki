@@ -2,11 +2,8 @@ Central paths headers
 >SUBSYSTEM|Family number|Function_querynumber|Organism or comment  
 
 | Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| SUBSYSTEM      | string |
-Defines grey lines
-Each subsystem may have many Family numbers  
-   |
+| ------------- |:-------------:| -----------------------------------------------------------:|
+| SUBSYSTEM      | string | Defines grey lines. Each subsystem may have many Family numbers   |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 

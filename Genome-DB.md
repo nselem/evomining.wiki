@@ -1,4 +1,5 @@
-# Genome Databases     
+# Genome Databases       
+   
 Inside directory DB 
 `mkdyr myDB`  
 `myDB.fasta`  

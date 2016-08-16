@@ -1,2 +1,2 @@
 #Natural Products
-Currently using MiBig database.  
+Currently using MiBig database http://mibig.secondarymetabolites.org/  

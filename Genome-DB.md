@@ -20,6 +20,7 @@ Genomes can be download from RAST directly at the web site or using docker-myras
 ### 4. Set your database as the Genomic Database.    
 run script setDB (pendent)  
 setDB must do:
+Rast_to_Evo
 `cat *faa > myfolder.fasta`  
 `mv myfolder.faa DB/myfolder`  
 `perl -p-i-e 's/=".+"/="myfolder"/ if /GENOME/' globals.pm `  

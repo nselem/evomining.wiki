@@ -5,14 +5,20 @@ EvoMining docker applications comes with a demo set of 17 Actinobacteria genomes
 In order to explore your own genomes using evoMining pipeline, follow this instructions.
 
 ### 1. Annotate your genomes on RAST.  
-Upload your genomes either fasta or gbk format to [RAST](http://rast.nmpdr.org/) annotator. Docker application myrast may be used to upload them on batch.    [docker-myrast](https://github.com/nselem/myrast).  
+Upload your genomes either fasta or gbk format to [RAST](http://rast.nmpdr.org/) annotator. Docker application [docker-myrast](https://github.com/nselem/myrast) may be used to upload them on batch.  
 
 ### 2. Download you genomes and place them on a folder, this directory will be called your volume.  
-Genomes can be download from RAST directly at the web site or using docker-myrast application.
+Genomes can be download from RAST directly at the web site or using docker-myrast application.  
+`mkdir /home/mydir  `  
+`mv *.faa /home/mydir`  
+`mv *.txt /home/mydyr`  
+`mv RAST.IDs /home/mydir `  
 
-### 3. Set your database as the Genomic Database.    
-After genomes have been donwload put them on a folder 
-https://github.com/nselem/myrast
+### 3. Pass this volume to evomining using the modifier -v when runing docker EvoMining.  
+`docker run -i -t -v /home/mydyr/:/var/www/html -p 80:80 newevomining /bin/bash`  
+
+### 4. Set your database as the Genomic Database.    
+run script setDB (pendent)  
 
 Inside directory DB 
 `mkdyr myDB`  

@@ -1,4 +1,6 @@
-# Genome Databases       
+# Genome Databases  
+EvoMining docker applications comes with a demo set of 17 Actinobacteria genomes. This genomes comes from NCBI, they were annotated on RAST and their protein file (faa) and RAST annotation were used on this pipeline. In order to distinguish from antismash hits, this genomes were previously explored for natural biosynthetic clusters. 
+      
 ## Construct your own Genome Database  
 In order to explore your own genomes using evoMining pipeline, follow this instructions.
 

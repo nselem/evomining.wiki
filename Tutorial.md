@@ -6,61 +6,30 @@
 </tr>
 
 <tr>
+<td> --genome_db,g </td>
+<td>          Default los17</td>
+<td>Genome files from RAST (*.faa, *.txt)
+Each file should be named JobId.faa or JobId.txt same JobId as in RAST. Also JobId.faa.evo files can be used to save time. </td>
+</tr>
+
+<tr>
 <td> --rast_ids </td>
-<td>          Required (No Default)</td>
+<td>          Required when genome is used (No Default)</td>
 <td>RAST ids tab-separated table  
 Columns: Job id\tGenome id\tOrganism name </td>
 </tr>
+
 <tr>
-<td>--queryfile,-q </td>
-<td>Required (No default) </td>
-<td> Aminoacid sequence on fasta file</td>
+<td> --natural_db,n </td>
+<td> Default MiBIG_DB.faa</td>
+<td> Natural products DB that will be used to detect expansions </td>
 </tr>
 
 
 <tr>
-<td>--special_org,-s </td>
-<td>Required (No default) </td>
-<td>Job Id (from RAST) for the cluster where your query belongs </td>
-</tr>
-
-
-<tr>
-<td>--e_value </td>
-<td> 1E-15 (float) </td>
-<td>E value. Minimal for a gene to be considered a hit </td>
-</tr>
-
-<tr>
-<td>--bitscore,-b</td>
-<td>Default: 0 (Positive integer) </td>
-<td> After one run look into file .BLAST.pre to be more restrictive on hits</td>
-</tr>
-
-<tr>
-<td>--cluster_radio -c</td>
-<td> 10 (Positive integer)</td>
-<td> Number of genes in the neighborhood to analize </td>
-</tr>
-
-<tr>
-<td> --e_cluster</td>
-<td> 1E-3 (float) </td>
-<td>  e-value for sequences from reference cluster, values above it will be colored</td>
-</tr>
-
-<tr>
-<td> --e_core </td>
-<td> 1E-3 (float)</td>
-<td> e-value for Best Bidirectional Hits used to cunstruct genomic core from clusters </td>
-</tr>
-
-<tr>
-<td> --list </td>
-<td> ls GENOME/*.faa </td>
-<td> (string separated by "," or ":". 
-       Example 1,2,4:6 produce a search on genomes 1,2,4,5,6)
-                        Leaving this option empty will conduce to search on all genomes in GENOME directory </td>
+<td> --central_db,n </td>
+<td> Default ALL_curado.fasta</td>
+<td> Central pathways DB. All enzymes that are BBH with enzymes on this data base will be considered to be involved on central pathway and not on expansions </td>
 </tr>
 
 </table>

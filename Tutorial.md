@@ -1,3 +1,18 @@
+# 0 Download docker EvoMining image  
+For details consult instalation page.
+    
+#1 Run evomining image
+ `docker run -i -t -v /home/yourvolume:/var/www/html/EvoMining/exchage -p 80:80 nselem/newevomining:latest /bin/bash`
+-i  
+-t  
+-v  
+-p  
+nselem/newevomining:latest  
+/bin/bash  
+
+##2 Set databases  
+`perl startevomining -g mygenomes -r myRastIds`  
+
 <table>
 <tr>
 <td> <b> Argument </b></td>
@@ -33,6 +48,10 @@ Columns: Job id\tGenome id\tOrganism name </td>
 </tr>
 
 </table>
-## 2 Run evomining image  
 
-`docker run -i -t -p 80:80 nselem/newevomining /bin/bash  `
+##3 View your results
+If you are running EvoMining on your local machine.   
+`http://localhos/html/evoMining/indexORIG.html`   
+or, if you are running EvoMining on a remote machine.   
+`http://yourip/html/evoMining/indexORIG.html`  
+and follow the steps.  

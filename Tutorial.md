@@ -4,15 +4,16 @@ For details consult instalation page.
 #1 Run evomining image
  `docker run -i -t -v /home/yourvolume:/var/www/html/EvoMining/exchage -p 80:80 nselem/newevomining:latest /bin/bash`  
 
- ##nselem/newevomining:latest## is the image being run.  
- ##docker run## is the command to run the image.  Docker run has the following modifiers:  
+ nselem/newevomining:latest is the image being run.  
+ docker run is the command to run the image.  Docker run has the following modifiers:  
+  
 <table>
-<td></td>
-<tr>
- -i, --interactive   </tr><tr>              Keep STDIN open even if not attached</tr></td>
-<td><tr>
- -t, --tty</tr><tr>                         Allocate a pseudo-TTY  (a linux terminal)</tr>
-</td></table>
+<tr><td>
+ -i, --interactive   </td><td>              Keep STDIN open even if not attached</td></tr>
+<tr><td>
+ -t, --tty</td><td>                         Allocate a pseudo-TTY  (a linux terminal)</td>
+</tr></table>
+
  -v, --volume value                Bind mount a volume (default []). 
                                    (Allows to share data and to keep results after the ephimer container dies)
  -p, --publish value               Publish a container's port(s) to the host (default [])

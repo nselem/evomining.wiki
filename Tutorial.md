@@ -12,11 +12,14 @@ For details consult instalation page.
  -i, --interactive   </td><td>              Keep STDIN open even if not attached</td></tr>
 <tr><td>
  -t, --tty</td><td>                         Allocate a pseudo-TTY  (a linux terminal)</td>
-</tr></table>
-
- -v, --volume value                Bind mount a volume (default []). 
-                                   (Allows to share data and to keep results after the ephimer container dies)
- -p, --publish value               Publish a container's port(s) to the host (default [])
+</tr><tr><td>
+ -v, --volume value </td>             <td>  Bind mount a volume (default []). 
+                                   (Allows to share data and to keep results after the ephimer container dies)</td>
+</tr>
+<tr><td>
+ -p, --publish value </td><td>               Publish a container's port(s) to the host (default [])</td>
+</tr>
+</table>
 
 /bin/bash  
 

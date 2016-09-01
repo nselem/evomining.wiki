@@ -22,7 +22,7 @@ For details consult instalation page.
 </table>
 
 Thats why on the modifier -v  
--v **/home/yourvolume**:/var/www/html/EvoMining/exchage 
+-v **/home/yourvolume**:/var/www/html/EvoMining/exchage   
 where **/home/yourvolume** should be your local volume, the place where your data will be stored.
 If you want to use your own databases this is the place where you should store them,.    
 -p 80:80

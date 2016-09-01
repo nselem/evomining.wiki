@@ -4,8 +4,8 @@ For details consult instalation page.
 #1 Run evomining image
  `docker run -i -t -v /home/yourvolume:/var/www/html/EvoMining/exchage -p 80:80 nselem/newevomining:latest /bin/bash`  
 
- nselem/newevomining:latest is the image being run.  
- docker run is the command to run the image.  Docker run has the following modifiers:  
+ **nselem/newevomining:latest** is the image being run.  
+ **docker run** is the command to run the image.  Docker run has the following modifiers:  
   
 <table>
 <tr><td>
@@ -21,7 +21,12 @@ For details consult instalation page.
 </tr>
 </table>
 
-/bin/bash  
+Thats why on the modifier -v  
+-v **/home/yourvolume**:/var/www/html/EvoMining/exchage 
+where **/home/yourvolume** should be your local volume, the place where your data will be stored.
+If you want to use your own databases this is the place where you should store them,.    
+-p 80:80
+**/bin/bash**  
 
 ##2 Set databases  
 `perl startevomining -g mygenomes -r myRastIds`  

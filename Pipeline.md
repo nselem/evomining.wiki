@@ -1,21 +1,21 @@
 # Main scripts
-## 1.1.Genome_RAST_to_Evo.pl    
+### 1.1.Genome_RAST_to_Evo.pl    
 Converts RAST format to EvoMining format.  
     
-## startEvoMining.pl     
+### startEvoMining.pl     
 Initialice EvoMining with custom genome, natural products and central pathways databases.  
   
-## reparaHEADER.pl  
+### reparaHEADER.pl  
 Blastp to detect expanded families from central pathways on the genome DB provided.  
   
-## heatplot.pl    
+### heatplot.pl    
 Draw heat plot of expanded families on browser.  
   
-## np_hits_from_cp.pl  
+### np_hits_from_cp.pl  
 Search recruitments of expanded families on natural products Database.  
 
-## align_shave_tree.pl  
+### align_shave_tree.pl  
 Align trees of expanded families eriched with natural products.  
   
-## color_tree.pl  
+### color_tree.pl  
 Draw trees marking antismash hits, MiBig NPs, Central pathways BBH and EvoMining hits.  

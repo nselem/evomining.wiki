@@ -2,9 +2,9 @@
 ========================================
 ## EvoMining Installation guide
 
-0. Install docker engine   
-1. Download nselem/newevomining docker image  
-2. Run EvoMining    
+1. Install docker engine   
+2. Download nselem/newevomining docker image  
+3. Run EvoMining    
 
 Follow the steps, and type the commands into your terminal, do not type $.  
   
@@ -32,7 +32,7 @@ You may need to restart your computer and not just log out from your session in 
 Test your docker engine with the command:    
 `$ docker run hello-world`    
 
-### 1 Download EvoMining images from DockerHub  
+### 2 Download EvoMining images from DockerHub  
 Pull evomining docker image from dockerHub with the following command:   
 `$ docker pull nselem/newevomining:latest  `    
   
@@ -47,7 +47,7 @@ It is posible to check that EvoMining images is installed by typing:
   
 ---  
   
-## 2 Run evomining image  
+## 3 Run evomining image  
 
 ### 2.1 Run evomining image
  `docker run -i -t -v /home/yourvolume:/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`
@@ -62,7 +62,7 @@ If you are running EvoMining on your local machine.
 or, if you are running EvoMining on a remote machine.   
 `http://yourip/html/EvoMining/index.html`  
 and follow the steps.  
-
+---   
 ### Curl installation
 - `$ which curl`
 - `$ sudo apt-get update`

@@ -38,13 +38,13 @@ Test your docker engine with the command:
 
 ## 2 Run evomining image  
 
-### 1 Run evomining image
+### 2.1 Run evomining image
  `docker run -i -t -v /home/yourvolume:/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`
 
-### 2 Set databases  
+### 2.2 Set databases  
 `perl startevomining -g mygenomes -r myRastIds`  
 
-### 3 View your results
+### 2.3 View your results
 If you are running EvoMining on your local machine.   
 `http://localhost/html/EvoMining/index.html`   
    

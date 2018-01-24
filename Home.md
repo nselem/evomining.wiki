@@ -1,13 +1,17 @@
 ![EvoMining.image](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/EvominingTree.png)
-  
-EvoMining is a functional phylogenomics method for identification of expanded, repurposed enzyme families, with the potential to catalyze new conversions in natural product biosynthesis. 
+    
+# EvoMining 
+EvoMining is a functional phylogenomics method for identification of expanded, repurposed enzyme families, with the potential to catalyze new conversions in natural product biosynthesis. EvoMining software is a standalone tool distributed as a docker image.  
+    
 
 - Usage  
 Please consult [Installation guide](https://github.com/nselem/EvoMining/blob/master/README.md) and [[Tutorial]]  
-- Introduction  
-Given a reference cluster CORASON helps you find similar clusters colouring them according to its identity percentage. Starting with a query protein sequence that belongs to a query-cluster CORASON will find on a Bacterial genome database, hit-clusters with an ortholog of the query-protein that in addition contains at least another sequence with an ortholog on the query-cluster. If exists a genomic core of hit-clusters its sequences will be concatenated and a phylogenetic tree will be constructed according to this aminoacid matrix, finally a report about enzyme core functionality will be provided.
 
- EvoMining allows identification of potentially divergent sequences from an expanded enzyme family, evominig-hits can be processed by CORASON  to identify variation on its cluster, so on perspective EvoMining and CORASON together can help to prioritize clusters that may be involved on chemical novelty. 
+- Introduction  
+Given a a family of enzymes EvoMining helps to recruitmennts of the expanded family into natural products biosynthetic gene cluster (BGCs) within a custom genomic database. EvoMining is a visual, evolutionary based genome mining tool with the milestone of prioritize non standard secondary metabolite biosynthetic pathways. The algorithm follows enzyme families from central pathways on their recruitment as components of natural products (NPs) biosynthetic gene clusters (BGCs). EvoMining assumption is that enzyme families are expanded frequently either by duplication or by horizontal gene transfer on prokaryotic genomes. These additional gene copies represents evolutionary raw material with high potential to be recruited into secondary metabolism to perform novel chemical functionalities. 
+
+
+EvoMining allows identification of potentially divergent sequences from an expanded enzyme family, evominig-hits can be processed by [CORASON](https://github.com/nselem/EvoDivMet/wiki)  to identify variation on its cluster, so on perspective EvoMining and CORASON together can help to prioritize clusters that may be involved on chemical novelty. 
 
 # Evomining
 ### Previous EvoDivMet work

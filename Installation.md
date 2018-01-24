@@ -31,10 +31,18 @@ Test your docker engine with the command:
 `$ docker run hello-world`    
 
 ### 1 Download EvoMining images from DockerHub  
+Pull evomining docker image from dockerHub with the following command:   
 `$ docker pull nselem/newevomining:latest  `    
   
 ##### Important    
-`docker pull ` may be slow depending on your internet connection, because nselem/evodivmet docker-image is being downloaded, its only this time won’t happen again.    
+`docker pull ` may be slow depending on your internet connection, at this step nselem/newevomining docker-image is being downloaded. Pull is run only once to download EvoMining images.
+
+It is posible to check that EvoMining images is installed by typing:  
+`$ docker images`    
+> REPOSITORY            TAG                 IMAGE ID            CREATED             SIZE
+> nselem/newevomining   latest              954ca43b8a23        4 months ago        2.58GB
+
+    
 
 ## 2 Run evomining image  
 

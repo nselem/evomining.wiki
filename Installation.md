@@ -15,8 +15,8 @@ EvoMining runs on docker, if you have docker engine installed skip this step.
 *if you don’t have curl follow [Curl installation](#curl-installation)  
   
 Then type:  
-    `$ sudo usermod -aG docker your-user`  
-Remember to substitute your-user with your user name    
+    `$ sudo usermod -aG docker <your-user>`  
+Remember to substitute <your-user> with your user name    
 Example: `nsm@Leia`  
 User: nsm    
 

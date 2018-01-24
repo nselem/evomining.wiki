@@ -58,10 +58,10 @@ Place yourself at your working directory.
 ### 3.2 Set databases  
 Initialize EvoMining pipeline on the interactive shell of the EvoMining docker image.  
 To run a test use:  
-`# perl startevomining`  
+`# perl startEvoMining.pl`  
   
 To run EvoMining with your own databases use the modifiers:  
-`# perl startevomining -g <genome-DB> -r <myRastIds> -c <central-DB> -n <natural-DB>`  
+`# perl startEvoMining.pl -g <genome-DB> -r <myRastIds> -c <central-DB> -n <natural-DB>`  
 
 Or follow the example tutorial.    
 

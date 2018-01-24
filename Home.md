@@ -13,15 +13,18 @@ Given a family of enzymes EvoMining helps to identify recruitments of the expand
 
 EvoMining allows identification of potentially divergent sequences from an expanded enzyme family, evominig-hits can be processed by [CORASON](https://github.com/nselem/EvoDivMet/wiki)  to identify variation on its cluster, so on perspective EvoMining and CORASON together can help to prioritize clusters that may be involved on chemical novelty. 
 
-### EvoDivMet work on genome mining  
-[EvoMining: biosynthetic gene clusters allows discovery of arseno-organic metabolites](http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)   
-[Evomining news](https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)   
+### EvoMining citation    
+Cruz-Morales, Pablo, Johannes Florian Kopp, Christian Martínez-Guerrero, Luis Alfonso Yáñez-Guerra, Nelly Selem-Mojica, Hilda Ramos-Aboites, Jörg Feldmann, and Francisco Barona-Gómez. 2016. “[Phylogenomic Analysis of Natural Products Biosynthetic Gene Clusters Allows Discovery of Arseno-Organic Metabolites in Model Streptomycetes.]
+(http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)” Genome Biology and Evolution 8 (6): 1906–16. doi:10.1093/gbe/evw125.
 
-### Reviews on genome Mining
-[Ziemert et al, June 2016](http://pubs.rsc.org/en/Content/ArticleLanding/2016/NP/C6NP00025H#!divAbstract)  
-[Marnix & Fischbach, 2015](http://www.nature.com/nchembio/journal/v11/n9/full/nchembio.1884.html)  
+### Reviews on genome Mining 
+Ziemert, Nadine, Mohammad Alanjary, and Tilmann Weber. 2016. “[ The Evolution of Genome Mining in Microbes – a Review.](http://pubs.rsc.org/en/Content/ArticleLanding/2016/NP/C6NP00025H#!divAbstract) 
+” Natural Product Reports 33 (8): 988–1005. doi:10.1039/C6NP00025H.  
+  
+Medema, Marnix H., and Michael A. Fischbach. 2015. “[Computational Approaches to Natural Product Discovery.](http://www.nature.com/nchembio/journal/v11/n9/full/nchembio.1884.html)” Nature Chemical Biology 11 (9): 639–48. doi:10.1038/nchembio.1884.      
+  
 [The Secondary Metabolite Bioinformatics Portal](http://www.secondarymetabolites.org/mining/)  
-
+[Evomining news](https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)  
 
   
 # 1 Run evomining image  

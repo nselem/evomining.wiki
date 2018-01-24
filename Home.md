@@ -21,7 +21,8 @@ Ziemert, Nadine, Mohammad Alanjary, and Tilmann Weber. 2016. “[ The Evolution 
 ” Natural Product Reports 33 (8): 988–1005. doi:10.1039/C6NP00025H.  
   
 Medema, Marnix H., and Michael A. Fischbach. 2015. “[Computational Approaches to Natural Product Discovery.](http://www.nature.com/nchembio/journal/v11/n9/full/nchembio.1884.html)” Nature Chemical Biology 11 (9): 639–48. doi:10.1038/nchembio.1884.      
-  
+
+### Related links    
 [The Secondary Metabolite Bioinformatics Portal](http://www.secondarymetabolites.org/mining/)  
   
 [Evomining news](https://codigof.mx/evomining-plataforma-bioinformatica-mexicano-desarrollar-nuevos-antibioticos/)  

@@ -4,7 +4,7 @@
 
 - [[Home]]
 - [[Installation]] 
-- [[Databases Conformation]]
 - [[Example and sample data]]
+- [[Databases Conformation]]
 - [[Pipeline]]
 - [[Tutorial]]

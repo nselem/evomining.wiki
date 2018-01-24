@@ -31,7 +31,7 @@ You may need to restart your computer and not just log out from your session in 
   
 Test your docker engine with the command:    
 `$ docker run hello-world`    
-
+---  
 ### 2 Download EvoMining images from DockerHub  
 Pull evomining docker image from dockerHub with the following command:   
 `$ docker pull nselem/newevomining:latest  `    
@@ -49,13 +49,13 @@ It is posible to check that EvoMining images is installed by typing:
   
 ## 3 Run evomining image  
 
-### 2.1 Run evomining image
+### 3.1 Run evomining image
  `docker run -i -t -v /home/yourvolume:/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`
 
-### 2.2 Set databases  
+### 3.2 Set databases  
 `perl startevomining -g mygenomes -r myRastIds`  
 
-### 2.3 View your results
+### 3.3 View your results
 If you are running EvoMining on your local machine.   
 `http://localhost/html/EvoMining/index.html`   
    

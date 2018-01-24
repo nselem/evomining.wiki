@@ -39,8 +39,8 @@ Pull evomining docker image from dockerHub with the following command:
 
 It is posible to check that EvoMining images is installed by typing:  
 `$ docker images`    
-> REPOSITORY            TAG                 IMAGE ID            CREATED             SIZE
-> nselem/newevomining   latest              954ca43b8a23        4 months ago        2.58GB
+> REPOSITORY            TAG                 IMAGE ID            CREATED             SIZE  
+> nselem/newevomining   latest              954ca43b8a23        4 months ago        2.58GB  
 
     
 

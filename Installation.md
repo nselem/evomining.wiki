@@ -1,4 +1,4 @@
-# Evomining using docker image:
+# Evomining docker image:
 ========================================
 ## EvoMining Installation guide
 
@@ -55,16 +55,17 @@ It is posible to check that EvoMining images is installed by typing:
  `docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`
 
 ### 3.2 Set databases  
-Initialize EvoMining pipeline on the interactive shell of the EvoMining docker image.
+Initialize EvoMining pipeline on the interactive shell of the EvoMining docker image.  
 `# perl startevomining -g <mygenomes> -r <myRastIds>`  
 
-### 3.3 View your results
+### 3.3 View your results  
+Open EvoMining web interface and follow the steps until the tree visualization.  
 If you are running EvoMining on your local machine.   
 `http://localhost/html/EvoMining/index.html`   
    
 or, if you are running EvoMining on a remote machine.   
-`http://yourip/html/EvoMining/index.html`  
-and follow the steps.   
+`http://<yourip>/html/EvoMining/index.html`  
+
 
 ---   
   

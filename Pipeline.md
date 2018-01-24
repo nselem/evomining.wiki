@@ -1,10 +1,10 @@
 # Main scripts  
-[Pipeline](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningWF.png)  
-[Starting EvoMining]()  
-[HeatMap](https://github.com/nselem/EvoMining/blob/master/images/HeatPlot.png)  
-[Recruitments](https://github.com/nselem/EvoMining/blob/master/images/EvoRecruit.png)
-[Tree generation]()  
-[Tree visualization]() 
+![Pipeline](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningWF.png)  
+![Starting EvoMining]()  
+![HeatMap](https://github.com/nselem/EvoMining/blob/master/images/HeatPlot.png)  
+![Recruitments](https://github.com/nselem/EvoMining/blob/master/images/EvoRecruit.png)
+![Tree generation]()  
+![Tree visualization]() 
 #### 1.1.Genome_RAST_to_Evo.pl    
 Converts RAST format to EvoMining format.  
     

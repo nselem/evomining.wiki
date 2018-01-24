@@ -4,8 +4,8 @@ Data-Driven Documents
 ===============
 
 - [[Home]]
+- [[Installation]] 
 - [[Databases Conformation]]
 - [[Example and sample data]]
-- [[Installation]]  
 - [[Pipeline]]
 - [[Tutorial]]

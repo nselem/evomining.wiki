@@ -7,5 +7,5 @@ Data-Driven Documents
 - [[Databases Conformation]]
 - [[Example and sample data]]
 - [[Installation]]  
-- [[Pipe line]]
+- [[Pipeline]]
 - [[Tutorial]]

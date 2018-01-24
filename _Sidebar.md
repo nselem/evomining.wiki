@@ -1,4 +1,4 @@
-[[[https://github.com/nselem/EvoMining/blob/master/images/HeatMap.png|alt="D3js Logo"|height=230px|width=310px]]](https://github.com/nselem/EvoMining/blob/master/images/HeatMap.png)
+[[[https://github.com/nselem/EvoMining/blob/master/images/HeatMap.png|alt="D3js Logo"|height=230px|width=310px]]](https://github.com/nselem/EvoMining/blob/master/images/EvoLogo.png)
 
 Data-Driven Documents
 ===============

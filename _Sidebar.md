@@ -1,7 +1,11 @@
-[[[http://148.247.230.39/newevomining/new/evomining_web/CORASON/corason.svg|alt="D3js Logo"|height=230px|width=310px]]](http://148.247.230.39/newevomining/new/evomining_web/CORASON/corason.svg)
+[[[https://github.com/nselem/EvoMining/blob/master/images/HeatMap.png|alt="D3js Logo"|height=230px|width=310px]]](https://github.com/nselem/EvoMining/blob/master/images/HeatMap.png)
 
 Data-Driven Documents
 ===============
 
 - [[Home]]
-- [[Big Scape]]
+- [[Databases Conformation]]
+- [[Example and sample data]]
+- [[Installation]]  
+- [[Pipe line]]
+- [[Tutorial]]

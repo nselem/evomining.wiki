@@ -52,10 +52,11 @@ It is posible to check that EvoMining images is installed by typing:
 ## 3 Run evomining image  
 
 ### 3.1 Run evomining image
- `docker run -i -t -v /home/yourvolume:/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`
+ `docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`
 
 ### 3.2 Set databases  
-`perl startevomining -g mygenomes -r myRastIds`  
+Initialize EvoMining pipeline on the interactive shell of the EvoMining docker image.
+`# perl startevomining -g <mygenomes> -r <myRastIds>`  
 
 ### 3.3 View your results
 If you are running EvoMining on your local machine.   

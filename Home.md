@@ -14,8 +14,7 @@ Given a family of enzymes EvoMining helps to identify recruitments of the expand
 EvoMining allows identification of potentially divergent sequences from an expanded enzyme family, evominig-hits can be processed by [CORASON](https://github.com/nselem/EvoDivMet/wiki)  to identify variation on its cluster, so on perspective EvoMining and CORASON together can help to prioritize clusters that may be involved on chemical novelty. 
 
 ### EvoMining citation    
-Cruz-Morales, Pablo, Johannes Florian Kopp, Christian Martínez-Guerrero, Luis Alfonso Yáñez-Guerra, Nelly Selem-Mojica, Hilda Ramos-Aboites, Jörg Feldmann, and Francisco Barona-Gómez. 2016. “[Phylogenomic Analysis of Natural Products Biosynthetic Gene Clusters Allows Discovery of Arseno-Organic Metabolites in Model Streptomycetes.]
-(http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)” Genome Biology and Evolution 8 (6): 1906–16. doi:10.1093/gbe/evw125.
+Cruz-Morales, Pablo, Johannes Florian Kopp, Christian Martínez-Guerrero, Luis Alfonso Yáñez-Guerra, Nelly Selem-Mojica, Hilda Ramos-Aboites, Jörg Feldmann, and Francisco Barona-Gómez. 2016. “[Phylogenomic Analysis of Natural Products Biosynthetic Gene Clusters Allows Discovery of Arseno-Organic Metabolites in Model Streptomycetes.](http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)” Genome Biology and Evolution 8 (6): 1906–16. doi:10.1093/gbe/evw125.
 
 ### Reviews on genome Mining 
 Ziemert, Nadine, Mohammad Alanjary, and Tilmann Weber. 2016. “[ The Evolution of Genome Mining in Microbes – a Review.](http://pubs.rsc.org/en/Content/ArticleLanding/2016/NP/C6NP00025H#!divAbstract) 

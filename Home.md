@@ -3,7 +3,7 @@
 EvoMining is a functional phylogenomics method for identification of expanded, repurposed enzyme families, with the potential to catalyze new conversions in natural product biosynthesis. 
 
 - Usage  
-Please consult [Installation guide] (https://github.com/nselem/EvoMining/blob/master/README.md) and [[Tutorial]]  
+Please consult [Installation guide](https://github.com/nselem/EvoMining/blob/master/README.md) and [[Tutorial]]  
 - Introduction  
 Given a reference cluster CORASON helps you find similar clusters colouring them according to its identity percentage. Starting with a query protein sequence that belongs to a query-cluster CORASON will find on a Bacterial genome database, hit-clusters with an ortholog of the query-protein that in addition contains at least another sequence with an ortholog on the query-cluster. If exists a genomic core of hit-clusters its sequences will be concatenated and a phylogenetic tree will be constructed according to this aminoacid matrix, finally a report about enzyme core functionality will be provided.
 

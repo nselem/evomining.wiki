@@ -7,7 +7,9 @@
 2. Run EvoMining    
 
 Follow the steps, and type the commands into your terminal, do not type $.  
-
+  
+---
+    
 ### 1. Install docker engine  
 EvoMining runs on docker, if you have docker engine installed skip this step.  
 
@@ -42,9 +44,9 @@ It is posible to check that EvoMining images is installed by typing:
 > REPOSITORY           |TAG           |IMAGE ID        |CREATED       |SIZE     |
 >----------------------|--------------|----------------|--------------|---------|
 > nselem/newevomining  | latest       |  954ca43b8a23  |4 months ago  | 2.58GB  |
-
-    
-
+  
+---  
+  
 ## 2 Run evomining image  
 
 ### 2.1 Run evomining image

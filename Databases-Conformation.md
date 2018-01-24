@@ -36,3 +36,5 @@ To do
 [ ] Construct a small test Database with Streptomyces and Corynebacyerium  
 [ ] Test if a family uses all queries and not just the first one.  
 
+## Natural Products
+Currently using MiBig database http://mibig.secondarymetabolites.org/  

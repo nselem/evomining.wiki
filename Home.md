@@ -16,11 +16,13 @@ EvoMining allows identification of potentially divergent sequences from an expan
 ### EvoMining citation    
 Cruz-Morales, Pablo, Johannes Florian Kopp, Christian Martínez-Guerrero, Luis Alfonso Yáñez-Guerra, Nelly Selem-Mojica, Hilda Ramos-Aboites, Jörg Feldmann, and Francisco Barona-Gómez. 2016. “[Phylogenomic Analysis of Natural Products Biosynthetic Gene Clusters Allows Discovery of Arseno-Organic Metabolites in Model Streptomycetes.](http://gbe.oxfordjournals.org/content/early/2016/06/10/gbe.evw125.abstract)” Genome Biology and Evolution 8 (6): 1906–16. doi:10.1093/gbe/evw125.
 
-### Reviews on genome mining citing EvoMining
+### Reviews on genome mining citing EvoMining  
+Medema, Marnix H., and Michael A. Fischbach. 2015. “[Computational Approaches to Natural Product Discovery.](http://www.nature.com/nchembio/journal/v11/n9/full/nchembio.1884.html)” Nature Chemical Biology 11 (9): 639–48. doi:10.1038/nchembio.1884.      
+  
 Ziemert, Nadine, Mohammad Alanjary, and Tilmann Weber. 2016. “[ The Evolution of Genome Mining in Microbes – a Review.](http://pubs.rsc.org/en/Content/ArticleLanding/2016/NP/C6NP00025H#!divAbstract) 
 ” Natural Product Reports 33 (8): 988–1005. doi:10.1039/C6NP00025H.  
   
-Medema, Marnix H., and Michael A. Fischbach. 2015. “[Computational Approaches to Natural Product Discovery.](http://www.nature.com/nchembio/journal/v11/n9/full/nchembio.1884.html)” Nature Chemical Biology 11 (9): 639–48. doi:10.1038/nchembio.1884.      
+Kim, Hyun Uk, Kai Blin, Sang Yup Lee, and Tilmann Weber. 2017. “[Recent Development of Computational Resources for New Antibiotics Discovery.](https://www.sciencedirect.com/science/article/pii/S1369527416301989)” Current Opinion in Microbiology 39 (October): 113–20. doi:10.1016/j.mib.2017.10.027.
 
 ### Related links    
 [The Secondary Metabolite Bioinformatics Portal](http://www.secondarymetabolites.org/mining/)  

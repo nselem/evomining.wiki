@@ -57,7 +57,7 @@ Place yourself at your working directory.
 
 ### 3.2 Set databases  
 Initialize EvoMining pipeline on the interactive shell of the EvoMining docker image.  
-To run a test use:  
+To run a default data included on docker distribution use:  
 `# perl startEvoMining.pl`  
   
 To run EvoMining with your own databases use the modifiers:  

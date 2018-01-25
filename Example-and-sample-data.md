@@ -1,8 +1,10 @@
-# Example:  
-Sample data  
-`wget https://github.com/nselem/EvoMining/tree/master/example`  
+# Example
+
+On this tutorial we will follow two EvoMining examples. 1)With default data, EvoMining web interface functionality is shown. 2)It is exemplified how to use custom the input databases with sample data. To learn more about how to construct the databases consult the databases site.  
+   
+## EvoMining web interface  
 1. After starting EvoMining on the promt start EvoMining web pipeline   
-![welcome](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png|width=50%)  
+![welcome](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)  
   
 2. Start expansions heat map  
 ![Start](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)
@@ -24,3 +26,6 @@ Sample data
 ![Expanded](https://github.com/nselem/EvoMining/blob/master/images/ExpandedTree.png)
 
 ALL_curado.fasta_MiBIG_DB.faa_los10
+
+Sample data  
+`wget https://github.com/nselem/EvoMining/tree/master/example`  

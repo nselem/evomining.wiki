@@ -1,12 +1,26 @@
 # Example:  
 Sample data  
 `wget https://github.com/nselem/EvoMining/tree/master/example`  
-![Start](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png |width=200)
+1. After starting EvoMining on the promt start EvoMining web pipeline   
+![welcome](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)  
+  
+2. Start expansions heat map  
+![Start](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)
+  
+3. Visualize expansions heatmap. Organisms are distributed on the rows of the table. Each colum represent an enzyme family. When an organism has a copy number above the average plus one standar deviation on one particular enzyme family, the correspondent square is filled in red, representing an expansion of tha enzyme family on that particular organism. Once the heatmap is finished, continue to the NP recruitment search.   
 ![HeatPlot](https://github.com/nselem/EvoMining/blob/master/images/HeatplotLos17.png)
+  
+4.NP recruitments  
 ![NP](https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png)
-![Non expanded](https://github.com/nselem/EvoMining/blob/master/images/Non%20expanded%20tree.png)
-![Expanded](https://github.com/nselem/EvoMining/blob/master/images/ExpandedTree.png)
+
+5.Selected trees finished   
 ![tress](https://github.com/nselem/EvoMining/blob/master/images/treeLos17.png)
-![welcome](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)
+  
+6.Visualize tree  
+6.1 Non expanded tree  
+![Non expanded](https://github.com/nselem/EvoMining/blob/master/images/Non%20expanded%20tree.png)
+
+6.2  Expanded tree  
+![Expanded](https://github.com/nselem/EvoMining/blob/master/images/ExpandedTree.png)
 
 ALL_curado.fasta_MiBIG_DB.faa_los10

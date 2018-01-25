@@ -2,7 +2,7 @@
 Sample data  
 `wget https://github.com/nselem/EvoMining/tree/master/example`  
 1. After starting EvoMining on the promt start EvoMining web pipeline   
-![welcome](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png|width=50px|height=50px)  
+![welcome](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png|width=50%)  
   
 2. Start expansions heat map  
 ![Start](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)

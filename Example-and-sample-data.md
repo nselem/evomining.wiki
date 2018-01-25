@@ -1,23 +1,28 @@
 On this tutorial are shown two EvoMining examples. 1) Utilizing default data, EvoMining web interface functionality is explained. 2)Use of custom input databases is exemplified  with sample data. To learn more about how to construct the databases consult the [databases site](https://github.com/nselem/EvoMining/wiki/Databases-Conformation).  
    
 ## EvoMining web interface  
-1. After starting EvoMining on the prompt start EvoMining web pipeline  [starting](https://github.com/nselem/EvoMining/wiki/Installation/#important)
+1. After start EvoMining on the docker image with the default data by typing `perl startEvoMining.pl`, start EvoMining web pipeline on firefox or any browser at the adress: [http://localhost/html/EvoMining/index.html](http://localhost/html/EvoMining/index.html). When in doubt about how to launch EvoMining docker, consult [Installation](https://github.com/nselem/EvoMining/wiki/Installation). This should be the welcome screen.     
 ![welcome](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)  
-  
-2. Start expansions heat map  
+   
+2. Start expansions heat map.
+On a second screen EvoMining requires the e-value required to consider a sequence inside a family, default:0.001. Press start to launch the script that for each enzymatic family identifies sequences that belong to the extended family.        
 ![Start](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)
   
-3. Visualize expansions heatmap. Organisms are distributed on the rows of the table. Each colum represent an enzyme family. When an organism has a copy number above the average plus one standar deviation on one particular enzyme family, the correspondent square is filled in red, representing an expansion of tha enzyme family on that particular organism. Once the heatmap is finished, continue to the NP recruitment search.   
+3. Visualize expansions heatmap.  
+A heatmap table it is presented to the user. Organisms are distributed on the rows of the table. Each column represents an enzyme family. When an organism has a copy number above the average plus one standard deviation on one particular enzyme family, the correspondent square is filled in red, representing an expansion of that enzyme family on that particular organism. Once the heatmap is finished, continue to the search of genes of the family that has been recruited onto natural product biosynthetic gene clusters, press the submit button.   
 ![HeatPlot](https://github.com/nselem/EvoMining/blob/master/images/HeatplotLos17.png)
   
-4.NP recruitments  
+4.Natural Product recruitments table.  
+On this case, a table present for each family which natural products (NPs) are recruited an where this NPs where tested and deposited on MI-BiG. Select which enzyme family will be send to a phylogenetic reconstruction.  
 ![NP](https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png)
 
 5.Selected trees finished   
+Once the phylogenetic history of an expanded family has been done, after alignment and curated, if it is enough information the trees that were able to generated are shown. Select a tree and send it to the visualization interface. 
 ![tress](https://github.com/nselem/EvoMining/blob/master/images/treeLos17.png)
   
-6.Visualize tree  
-6.1 Non expanded tree  
+6.Visualizing trees  
+6.1 Non expanded tree. 
+This is an example of a tree coming from a family that is non recruited.    
 ![Non expanded](https://github.com/nselem/EvoMining/blob/master/images/Non%20expanded%20tree.png)
 
 6.2  Expanded tree  
@@ -25,5 +30,6 @@ On this tutorial are shown two EvoMining examples. 1) Utilizing default data, Ev
 
 ALL_curado.fasta_MiBIG_DB.faa_los10
 
+## 2 Custom database  
 Sample data  
 `wget https://github.com/nselem/EvoMining/tree/master/example`  

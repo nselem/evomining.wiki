@@ -1,9 +1,7 @@
-# Example
-
 On this tutorial are shown two EvoMining examples. 1) Utilizing default data, EvoMining web interface functionality is explained. 2)Use of custom input databases is exemplified  with sample data. To learn more about how to construct the databases consult the [databases site](https://github.com/nselem/EvoMining/wiki/Databases-Conformation).  
    
 ## EvoMining web interface  
-1. After starting EvoMining on the promt start EvoMining web pipeline   
+1. After starting EvoMining on the prompt start EvoMining web pipeline  [starting](https://github.com/nselem/EvoMining/wiki/Installation/#3.2-set-databases)
 ![welcome](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)  
   
 2. Start expansions heat map  

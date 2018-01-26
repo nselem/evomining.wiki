@@ -1,4 +1,6 @@
-A docker image is a way to wrap on a container a piece of software along with all its dependencies, assuring that the software will stay functional resisting the time pass. Along this tutorial several docker images were requested, this appendix explains in detail the general structure of the commands frequently used.  
+[Docker](https://www.docker.com) is the company driving the container movement. Its containers are compatible with cloud services like [Amazon web servers](https://aws.amazon.com/) that allows to rent great computational power instead of buying big servers.
+
+A docker image is a way to wrap on a container a piece of software along with all its dependencies, assuring that the software will stay functional resisting the evolving versions of dependencies and the passing time. Along this tutorial several docker images were requested, this appendix explains in detail the general structure of the commands frequently used.  
 
 ## Docker image downlaoding  
 `docker pull nselem/newevomining:latest`   

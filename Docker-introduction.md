@@ -15,3 +15,15 @@ A docker image is a way to wrap on a container a piece of software along with al
 The `/bin/bash` at the end of the instructions means that the image should start with an interactive bash session, where other pieces of software can be run like perl or python scripts.  
   
 Finally, the `-p 80:80` instruction in EvoMining stand for the interaction with a web browser on the port 80, sometimes this port is not available and another one should be selected.
+
+## Listing images  
+  
+`docker images`  displays a list of the available docker images on a computer.  
+`docker rmi <IMAGE ID>` removes selected images  
+
+## Docker containers  
+
+Every time that you run an image a docker container is generated.  
+`docker ps` displays a list of all containers currently running at your computer.  
+`docker rm <CONTAINER ID>` removes selected containers  
+`docker rm $(docker ps -a -q)` removes old and unused containers.   

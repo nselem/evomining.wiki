@@ -16,7 +16,7 @@ The `/bin/bash` at the end of the instructions means that the image should start
   
 Finally, the `-p 80:80` instruction in EvoMining stand for the interaction with a web browser on the port 80, sometimes this port is not available and another one should be selected.
 
-## Listing images  
+## Docker images  
   
 `docker images`  displays a list of the available docker images on a computer.  
 `docker rmi <IMAGE ID>` removes selected images  

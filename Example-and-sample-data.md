@@ -3,8 +3,9 @@ On this tutorial are shown two EvoMining examples. 1) Utilizing default data, Ev
 ## EvoMining web interface  
 ### 1. Welcome Screen  
 After start EvoMining on the docker image with the default data by typing `perl startEvoMining.pl`, start EvoMining web pipeline on firefox or any browser at the adress: [http://localhost/html/EvoMining/index.html](http://localhost/html/EvoMining/index.html). When in doubt about how to launch EvoMining docker, consult [Installation](https://github.com/nselem/EvoMining/wiki/Installation). This should be the welcome screen.     
-![welcome](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png =100x)  
-[[[https://github.com/nselem/EvoMining/blob/master/images/EvoLogo.png|alt="D3js Logo"|height=60px|width=100%]]](https://github.com/nselem/EvoMining/blob/master/images/EvoLogo.png)   
+
+[[[https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png|alt="Welcome"|height=60px|width=100%]]](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)   
+
 ### 2. Start expansions heat map.
 On a second screen EvoMining requires the e-value required to consider a sequence inside a family, default:0.001. Press start to launch the script that for each enzymatic family identifies sequences that belong to the extended family.        
 ![Start](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)

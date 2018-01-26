@@ -17,13 +17,13 @@ A heatmap table it is presented to the user. Organisms are distributed on the ro
 
 ### 4.Natural Product recruitments table.  
 On this case, a table present for each family which natural products (NPs) are recruited an where this NPs where tested and deposited on MI-BiG. Select which enzyme family will be send to a phylogenetic reconstruction.  
-[[[https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png|alt="NP"|height=300px|width=200|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png)   
+[[[https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png|alt="NP"|height=300px|width=100|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png)   
   
 
 
 ### 5.Selected trees finished   
 Once the phylogenetic history of an expanded family has been done, after alignment and curated, if it is enough information the trees that were able to generated are shown. Select a tree and send it to the visualization interface. 
-[[[https://github.com/nselem/EvoMining/blob/master/images/treeLos17.png|alt="Trees"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/treeLos17.png)   
+[[[https://github.com/nselem/EvoMining/blob/master/images/treeLos17.png|alt="Trees"|height=300px|width=100|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/treeLos17.png)   
   
 ### 6.Visualizing trees  
 #### 6.1 Non expanded tree. 

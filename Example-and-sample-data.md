@@ -41,16 +41,15 @@ Results are available at the terminal on path
 `ALL_curado.fasta_MiBIG_DB.faa_los17`  
 
 ## 2 Custom database  
-This part explains how to use databases diferent from default, for that purpose this [sample data](https://github.com/nselem/EvoMining/tree/master/example) will be used. There is no need to download the data because they are already included at the EvoMining docker.  
+This part explains how to use databases introduced by the user, for that purpose this [sample data](https://github.com/nselem/EvoMining/tree/master/example) will be used. There is no need to download the data because they are already included at the EvoMining docker.  
 
 Input sample data contains:  
-
 |File            |  Description                             |
 |----------------|------------------------------------------|
-|los10           | Directory with the genome database       |  
-|Rast.los10perl  | Tab separated File with genome Names/Ids |
-|mycent_los10    | Central database file (fasta)            |
-|my_nat_los10    | Natural products database                |
+|los17           | Directory with the genome database       |  
+|los17Rast.ids   | Tab separated File with genome Names/Ids |
+|central-DB.fasta| Central database file (fasta)            |
+|natural-DB.fasta| Natural products database                |
   
 - Open a terminal and place your self on a local directory.  
 cd </path/to/mydirectory>  
@@ -65,11 +64,11 @@ At this time the local directory /path/to/mydirectory and docker directory /var/
 
 -Check that the data are correctly at your directory  
 `ls /path/to/mydirectory` 
-> los10  mycent_los10  my_nat_los10  Rast.los10  
+> central-DB.fasta  los17  los17Rast.ids  natural-DB.fasta
 
 - Start EvoMining with non default databases   
-perl startEvoMining.pl -g los10  -c mycent_los10 -n  my_nat_los10  -r Rast.los10
-This command starts EvoMining using as central-DB the file mycent_los10, as natural-DB my_nat_los10 and as genome DB the genomes contained on the directory los10. It also needs the Rast.los10 that containes for each genome its name and its corresponding RAST id.   
+perl startEvoMining.pl -g los17  -c central-DB.fasta -n  natural-DB.fasta  -r los17Rast.ids
+This command starts EvoMining using as central-DB the file central-DB.fasta, as natural-DB natural-DB.fasta and as genome DB the genomes contained on the directory los17. It also needs the los17Rast.ids that containes for each genome its name and its corresponding RAST id.   
 
 - EvoMining browser   
 Open EvoMining web interface and follow the steps as on the prior example.  
@@ -77,6 +76,4 @@ Open EvoMining web interface and follow the steps as on the prior example.
 - Results  
 Results e.g. trees and alignments will be stored at `/path/to/mydirectory` on the directory:  
 `<central-DB>/<natural-DB>/<genome-DB>  `  on this case this information correspondes to:  
-`mycent_los10_my_nat_los10_los10`  
-
-
+`central-DB.fasta_natural-DB.fasta_los17`  

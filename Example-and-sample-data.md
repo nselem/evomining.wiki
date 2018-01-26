@@ -44,12 +44,12 @@ Results are available at the terminal on path
 This part explains how to use databases introduced by the user, for that purpose this [sample data](https://github.com/nselem/EvoMining/tree/master/example) will be used. There is no need to download the data because they are already included at the EvoMining docker.  
 
 Input sample data contains:  
-|File            |  Description                             |
-|----------------|------------------------------------------|
-|los17           | Directory with the genome database       |  
-|los17Rast.ids   | Tab separated File with genome Names/Ids |
-|central-DB.fasta| Central database file (fasta)            |
-|natural-DB.fasta| Natural products database                |
+|File            |  Description                             |  
+|----------------|------------------------------------------|  
+|los17           | Directory with the genome database       |   
+|los17Rast.ids   | Tab separated File with genome Names/Ids |  
+|central-DB.fasta| Central database file (fasta)            |  
+|natural-DB.fasta| Natural products database                |  
   
 - Open a terminal and place your self on a local directory.  
 cd </path/to/mydirectory>  

@@ -33,12 +33,15 @@ ALL_curado.fasta_MiBIG_DB.faa_los10
 ## 2 Custom database  
 This part explains how to use databases diferent from default, for that purpose this [sample data](https://github.com/nselem/EvoMining/tree/master/example) will be used. There is no need to download the data because they are already included at the EvoMining docker.  
 
-Input sampla data contains:  
-los10  
-Rast.los10perl  
-mycent_los10   
-my_nat_los10   
+Input sample data contains:  
 
+|File            |  Description                             |
+|----------------|------------------------------------------|
+|los10           | Directory with the genome database       |  
+|Rast.los10perl  | Tab separated File with genome Names/Ids |
+|mycent_los10    | Central database file (fasta)            |
+|my_nat_los10    | Natural products database                |
+  
 
 Place your self on a folder 
 After starting EvoMining docker image.
@@ -48,8 +51,6 @@ There are a sampla data preloaded on EvoMining docker.
 Move this data into your local machine directory: 
 `cp -r /var/www/html/EvoMining/example/* /var/www/html/EvoMining/exchange/.`  
 This instruction move the content of the example folder inside the docker container into 
-
-`wget https://github.com/nselem/EvoMining/tree/master/example`  
 los10  mycent_los10  my_nat_los10  Rast.los10
 los10  mycent_los10  mycent_los10_my_nat_los10_los10  my_nat_los10  Rast.los10perl startEvoMining.pl -g los10  -c mycent_los10 -n  my_nat_los10  -r Rast.los10
 

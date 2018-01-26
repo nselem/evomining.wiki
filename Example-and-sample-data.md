@@ -53,7 +53,7 @@ Input sample data contains:
 |natural-DB.fasta| Natural products database                |  
    
 - Open a terminal and place your self on a local directory.  
-cd </path/to/mydirectory>  
+`cd </path/to/mydirectory>  `
   
 - Start EvoMining docker image.  
 `$ docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`  

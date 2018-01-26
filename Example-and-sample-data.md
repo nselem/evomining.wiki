@@ -31,5 +31,18 @@ This is an example of a tree coming from a family that is non recruited.
 ALL_curado.fasta_MiBIG_DB.faa_los10
 
 ## 2 Custom database  
-Sample data  
+This part explains how to use databases diferent from default, for that purpose [sample data](https://github.com/nselem/EvoMining/tree/master/example) will be used.  
+
+Place your self on a folder 
+After starting EvoMining docker image.
+`$ docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash  `
+
+There are a sampla data preloaded on EvoMining docker.  
+Move this data into your local machine directory: 
+`cp -r /var/www/html/EvoMining/example/* /var/www/html/EvoMining/exchange/.`  
+This instruction move the content of the example folder inside the docker container into 
+
 `wget https://github.com/nselem/EvoMining/tree/master/example`  
+los10  mycent_los10  my_nat_los10  Rast.los10
+los10  mycent_los10  mycent_los10_my_nat_los10_los10  my_nat_los10  Rast.los10perl startEvoMining.pl -g los10  -c mycent_los10 -n  my_nat_los10  -r Rast.los10
+

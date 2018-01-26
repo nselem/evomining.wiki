@@ -17,7 +17,7 @@ A heatmap table it is presented to the user. Organisms are distributed on the ro
 
 ### 4.Natural Product recruitments table.  
 On this case, a table present for each family which natural products (NPs) are recruited an where this NPs where tested and deposited on MI-BiG. Select which enzyme family will be send to a phylogenetic reconstruction.  
-[[[https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png|alt="NP"|height=300px|width=50%|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png)   
+[[[https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png|alt="NP"|height=300px|width=10%]]](https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png)   
   
 
 

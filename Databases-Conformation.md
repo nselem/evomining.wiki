@@ -29,7 +29,7 @@ querynumber a unique consecutive identifier.
 #### Organism or comment 
 Organism name or comment.  
 
-##Example  
+## Example  
 >3PGA_AMINOACIDS|1|Phosphoglyceratedehydrogenase1|Cglu  
 
 To do  
@@ -38,3 +38,5 @@ To do
 
 ## Natural Products
 Currently using MiBig database http://mibig.secondarymetabolites.org/  
+
+## Genomic DB  

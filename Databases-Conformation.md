@@ -1,8 +1,8 @@
 # EvoMining databases conformation  
 This is a tutorial about how to conform EvoMining main databases   
 - [Central DB](#central-db)  
-- [Genomic DB](#genomic-db)  
 - [Natural products DB](#natural-DB)  
+- [Genomic DB](#genomic-db)  
 - [AntiSMASH DB](#anti-smash-DB) (optional)  
 ![EvoMining.workflow](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningWF.png)
 
@@ -32,8 +32,16 @@ Organism name or comment.
 >3PGA_AMINOACIDS|1|Phosphoglyceratedehydrogenase1|Cglu  
 
 EvoMining curated [Actinobacteria central-DB](https://github.com/nselem/EvoMining/blob/master/databases/central-DB-Actinobacteria) is available. This central-DB contains enzymes from 9 metabolic subsystems.  
-
+get the Actinobacteria central DB by `wget https://github.com/nselem/EvoMining/blob/master/databases/central-DB-Actinobacteria`  
+  
 ## Natural Products
 Currently using MiBig database http://mibig.secondarymetabolites.org/  
-
+[natural-DB](https://github.com/nselem/EvoMining/blob/master/databases/natural-DB)  
+  
 ## Genomic DB  
+[Rast Ids]()  
+Download the full Actinobacteria genomic DB and add you genome at the end  
+[]()  
+
+## antiSMASH DB (optional)  
+[antiSMASH DB](https://github.com/nselem/EvoMining/blob/master/databases/antiSMASH-DB)

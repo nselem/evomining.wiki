@@ -4,7 +4,7 @@ On this tutorial are shown two EvoMining examples. 1) Utilizing default data, Ev
 ### 1. Welcome Screen  
 After start EvoMining on the docker image with the default data by typing `perl startEvoMining.pl`, start EvoMining web pipeline on firefox or any browser at the adress: [http://localhost/html/EvoMining/index.html](http://localhost/html/EvoMining/index.html). When in doubt about how to launch EvoMining docker, consult [Installation](https://github.com/nselem/EvoMining/wiki/Installation?style=centerme). This should be the welcome screen.     
 
-[[[https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png|alt="Welcome"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)   
+[[[https://github.com/nselem/EvoMining/blob/master/images/StartEvoMining.png|alt="Welcome"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/StartEvoMining.png)   
 
 ### 2. Start expansions heat map.
 On a second screen EvoMining requires the e-value required to consider a sequence inside a family, default:0.001. Press start to launch the script that for each enzymatic family identifies sequences that belong to the extended family.        
@@ -53,22 +53,23 @@ Input sample data contains:
 |natural-DB.fasta| Natural products database                |  
    
 - Open a terminal and place your self on a local directory.  
-`cd </path/to/mydirectory>  `
+`$ cd </path/to/mydirectory>  `  
+On the terminal prompt the starting character is `$` on the docker prompt the starting char is `#`.  
   
 - Start EvoMining docker image.  
 `$ docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`  
 
-At this time the local directory /path/to/mydirectory and docker directory /var/www/html/EvoMining/exchange are shared.   
+At this time the local directory `/path/to/mydirectory` and docker directory `/var/www/html/EvoMining/exchange`  are shared.   
 
 - Move the sample data from the EvoMining docker into your local machine directory:  
-`cp -r /var/www/html/EvoMining/example/* /var/www/html/EvoMining/exchange/.`   
+`# cp -r /var/www/html/EvoMining/example/* /var/www/html/EvoMining/exchange/.`   
 
 -Check that the data are correctly at your directory  
-`ls /path/to/mydirectory` 
+`$ ls /path/to/mydirectory` 
 > central-DB.fasta  los17  los17Rast.ids  natural-DB.fasta
 
 - Start EvoMining with non default databases   
-perl startEvoMining.pl -g los17  -c central-DB.fasta -n  natural-DB.fasta  -r los17Rast.ids
+`# perl startEvoMining.pl -g los17  -c central-DB.fasta -n  natural-DB.fasta  -r los17Rast.ids`  
 This command starts EvoMining using as central-DB the file central-DB.fasta, as natural-DB natural-DB.fasta and as genome DB the genomes contained on the directory los17. It also needs the los17Rast.ids that containes for each genome its name and its corresponding RAST id.   
 
 - EvoMining browser   
@@ -76,5 +77,5 @@ Open EvoMining web interface and follow the steps as on the prior example.
 
 - Results  
 Results e.g. trees and alignments will be stored at `/path/to/mydirectory` on the directory:  
-`<central-DB>/<natural-DB>/<genome-DB>  `  on this case this information correspondes to:  
+`<central-DB>/<natural-DB>/<genome-DB>  `  on this case this information correspondes to:    
 `central-DB.fasta_natural-DB.fasta_los17`  

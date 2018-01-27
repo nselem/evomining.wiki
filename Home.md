@@ -5,7 +5,7 @@ EvoMining is a functional phylogenomics method for identification of expanded, r
     
 
 ## Usage  
-Please consult [Installation guide](https://github.com/nselem/EvoMining/blob/master/README.md) and [[Tutorial]]  
+Please consult [Installation guide](https://github.com/nselem/EvoMining/blob/master/README.md), [[Example and sample data]] and [[Tutorial]]  
 
 ## Introduction  
 Given a family of enzymes EvoMining helps to identify recruitments of the expanded family into natural products biosynthetic gene cluster (BGCs) within a custom genomic database. EvoMining is a visual, evolutionary based genome mining tool with the milestone of prioritize non standard secondary metabolite biosynthetic pathways. The algorithm follows enzyme families from central pathways on their recruitment as components of natural products (NPs) biosynthetic gene clusters (BGCs). EvoMining assumption is that enzyme families are expanded frequently either by duplication or by horizontal gene transfer on prokaryotic genomes. These additional gene copies represents evolutionary raw material with high potential to be recruited into secondary metabolism to perform novel chemical functionalities. 

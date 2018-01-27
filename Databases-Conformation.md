@@ -9,13 +9,12 @@ This is a tutorial about how to conform EvoMining main databases
 EvoMining inputs are: (1) a custom genomic database (genomic-DB), (2) a central pathways database (central-DB) and (3) a natural product database (natural-DB) composed of genes that belongs to experimentally tested BGCs. These three databases are provided and can be modified replaced and expanded by the user. The genomic-DB is a collection of genomes in RAST format from taxonomically related organisms. The current central-DB contains  central pathways from Actinobacteria previously curated (Barona-Gómez, et al. 2012, Cruz-Morales et al. 2016 ).  The present natural-DB comprises all sequences that belongs to some BGCs from The Minimum Information about a Biosynthetic Gene cluster (MIBiG) (Medema et al. 2015).
 
 ## Central DB 
-
-Central paths headers
+Central DB contains seeds of enzyme families that are candidates to posses expansions within a desired genomic-DB. Central-DB format is a fasta file with a special header.  
+Central paths headers:  
 `>SUBSYSTEM|Family number|Function_querynumber|Organism or comment  `
 
 #### SUBSYSTEM    
-Defines grey lines. 
-Each subsystem may have many Family numbers   
+Subsystem refers to metabolic subsystem. Each subsystem may have many Family numbers   
 
 #### Family number 
 Defines columns on heatplot 
@@ -32,9 +31,7 @@ Organism name or comment.
 #### Example  
 >3PGA_AMINOACIDS|1|Phosphoglyceratedehydrogenase1|Cglu  
 
-To do  
-[ ] Construct a small test Database with Streptomyces and Corynebacyerium  
-[ ] Test if a family uses all queries and not just the first one.  
+EvoMining curated [Actinobacteria central-DB](https://github.com/nselem/EvoMining/blob/master/databases/central-DB-Actinobacteria) is available. This central-DB contains enzymes from 9 metabolic subsystems.  
 
 ## Natural Products
 Currently using MiBig database http://mibig.secondarymetabolites.org/  

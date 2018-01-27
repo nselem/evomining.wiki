@@ -40,7 +40,7 @@ This family is >3PGA_AMINOACIDS|1|Phosphoglycerate_dehydrogenase_1|Cglu
 #### 6.2  Expanded tree  
 >3PGA_AMINOACIDS|2|Phosphoserine_aminotransferase_3|none
   
-[[[https://github.com/nselem/EvoMining/blob/master/images/ExpandedTree.png|alt="Non expanded"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/ExpandedTree.png)   
+[[[https://github.com/nselem/EvoMining/blob/master/images/Expanded.svg|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Expanded.svg)   
   
 Results are available at the terminal on path  
 `ALL_curado.fasta_MiBIG_DB.faa_los17`  

@@ -35,7 +35,7 @@ Once the phylogenetic history of an expanded family has been done, after alignme
 This is an example of a tree coming from a family that is non recruited.   
 This family is >3PGA_AMINOACIDS|1|Phosphoglycerate_dehydrogenase_1|Cglu
    
-[[[https://github.com/nselem/EvoMining/blob/master/images/Non%20expanded%20tree.png|alt="Non expanded"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Non%20expanded%20tree.png)   
+[[[https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.svg|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.svg)   
 
 #### 6.2  Expanded tree  
 >3PGA_AMINOACIDS|2|Phosphoserine_aminotransferase_3|none

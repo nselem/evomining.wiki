@@ -2,7 +2,9 @@ On this tutorial are shown two EvoMining examples. 1) Utilizing default data, Ev
    
 ## EvoMining web interface  
 ### 1. Welcome Screen  
-After start EvoMining on the docker image with the default data by typing `perl startEvoMining.pl`, start EvoMining web pipeline on firefox or any browser at the adress: [http://localhost/html/EvoMining/index.html](http://localhost/html/EvoMining/index.html). When in doubt about how to launch EvoMining docker, consult [Installation](https://github.com/nselem/EvoMining/wiki/Installation?style=centerme). This should be the welcome screen.     
+After start EvoMining on the docker image with the default data by typing  
+`perl startEvoMining.pl`, start EvoMining web pipeline on firefox or any browser at the adress:  
+ [http://localhost/html/EvoMining/index.html](http://localhost/html/EvoMining/index.html). When in doubt about how to launch EvoMining docker, consult [Installation](https://github.com/nselem/EvoMining/wiki/Installation?style=centerme). This should be the welcome screen.     
 
 [[[https://github.com/nselem/EvoMining/blob/master/images/StartEvoMining.png|alt="Welcome"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/StartEvoMining.png)   
 

@@ -12,7 +12,7 @@ This should be the welcome screen, press the start button to initialize the web 
 [[[https://github.com/nselem/EvoMining/blob/master/images/StartEvoMining.png|alt="Welcome"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/StartEvoMining.png)   
 
 ### 2. Start expansions heat map.
-On a second screen EvoMining requires the e-value required to consider a sequence inside a family, default:0.001. Press start to launch the script that for each enzymatic family identifies sequences that belong to the extended family.        
+On a second screen EvoMining requires the e-value required to consider a sequence inside a family, default:0.001. Press submit button to launch the expansions script that for each enzymatic family identifies sequences belonging to the expanded family.        
 [[[https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png|alt="Start"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)   
   
 ### 3. Visualize expansions heatmap.  

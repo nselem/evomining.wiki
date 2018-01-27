@@ -25,7 +25,7 @@ On this case, a table presents for each family its known recruitments into natur
 [[[https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png|alt="NP"|height=300px|width=10%]]](https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png)   
   
 ### 5.Selected trees finished   
-Once the phylogenetic history of an expanded family has been done, after alignment and curated, if it is enough information the trees that were able to generated are shown. Select a tree and send it to the visualization interface. 
+Once the phylogenetic history of an expanded family has been done, after alignment and curation,  trees that were able to finish are shown. Select a tree and send it to the visualization interface. 
 [[[https://github.com/nselem/EvoMining/blob/master/images/treeLos17.png|alt="Trees"|height=300px|width=100|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/treeLos17.png)   
   
 ### 6.Visualizing trees  

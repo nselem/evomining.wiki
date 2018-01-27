@@ -42,6 +42,8 @@ Currently using MiBig database http://mibig.secondarymetabolites.org/
 [Rast Ids]()  
 Download the full Actinobacteria genomic DB and add you genome at the end  
 []()  
+evomining  
+SzbLaft1  
 
 ## antiSMASH DB (optional)  
 [antiSMASH DB](https://github.com/nselem/EvoMining/blob/master/databases/antiSMASH-DB)

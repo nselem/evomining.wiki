@@ -7,7 +7,7 @@ start EvoMining on the prompt of the docker image with the default data by typin
 Once the script finished, start EvoMining web pipeline on firefox or any browser at the adress:  
 `http://localhost/html/EvoMining/index.html`.  
 When in doubt about how to launch EvoMining docker, consult [Installation](https://github.com/nselem/EvoMining/wiki/Installation?style=centerme).  
-This should be the welcome screen.     
+This should be the welcome screen, press the start button to initialize the web interface.     
 
 [[[https://github.com/nselem/EvoMining/blob/master/images/StartEvoMining.png|alt="Welcome"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/StartEvoMining.png)   
 

@@ -21,7 +21,7 @@ A heatmap table is presented to the user once the expanded family has been gathe
   
 
 ### 4.Natural Product recruitments table.  
-On this case, a table presents for each family its known recruitments into natural product (NPs) biosynthetic gene clusters. Metadata from MI-BiG such as type of natural product and taxonomy of the producer organism are shown. Select an enzyme family to continue into a phylogenetic reconstruction.  
+On this case, a table presents for each family its known recruitments into natural product (NPs) biosynthetic gene clusters. Metadata from [MI-BiG](https://mibig.secondarymetabolites.org/) such as type of natural product and taxonomy of the producer organism are shown. Select an enzyme family to continue into a phylogenetic reconstruction.  
 [[[https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png|alt="NP"|height=300px|width=10%]]](https://github.com/nselem/EvoMining/blob/master/images/NP_los17.png)   
   
 ### 5.Selected trees finished   
@@ -32,18 +32,18 @@ Once the phylogenetic history of an expanded family has been done, after alignme
 Tree visualization integrates zooming and panning when trees are under mouse click. This characteristic allows to perform a detailed tree exploration. Trees are interactive in the sense that leaves can be clicked in and send it to context visualization to compare its genomic contexts. Context visualization displays on a tooltip metadata derived from [RAST](http://rast.nmpdr.org/rast.cgi) functional anotation. Trees are scalable vector graph (svg) files that remain available on you local directory.      
 
 #### 6.1 Non expanded tree. 
-This is an example of a tree coming from a family that has not been recruited. Phosphoserine aminotransferase the third enzyme from 3PGA aminoacid pathway is present mainly as a single copy on this set of organisms, this family has not been expanded on this example database. Recruitments from MI-BiG are not present on this tree, and there are not experimental evidence from MI-BiG that there are copies of this family devoted to secondary metabolism. Sequences used as seeds on the central-DB are orange colored, Best Bidirectional hits (BBH) of the seeds are red marked. The tree shows a leave marked on cyan, this color corresponds to the optional antiSMASH database, i.e. those copies that has been identified by antiSMASH software as candidate to belong to a BGC.  
+This is an example of a tree coming from a family that has not been recruited. Phosphoserine aminotransferase the third enzyme from 3PGA aminoacid pathway is present mainly as a single copy on this set of organisms, this family has not been expanded on this example database. Recruitments from [MI-BiG](https://mibig.secondarymetabolites.org/) are not present on this tree, and there are not experimental evidence from [MI-BiG](https://mibig.secondarymetabolites.org/) that there are copies of this family devoted to secondary metabolism. Sequences used as seeds on the central-DB are orange colored, Best Bidirectional hits (BBH) of the seeds are red marked. The tree shows a leave marked on cyan, this color corresponds to the optional antiSMASH database, i.e. those copies that has been identified by antiSMASH software as candidate to belong to a BGC.  
    
 [[[https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.svg|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.svg)   
 
 Metadata like organism name and gene id are displayed on tree leaves when mouseover. 
 
 #### 6.2  Expanded tree  
-This example corresponds to the Phosphoglycerate dehydrogenase, the first enzyme from the 3PGA aminoacid pathway. In contrast with the previous non expanded tree, Phosphoglycerate dehydrogenase tree posses an expanded family showing MI-BiG evidence that has been recruited multiple times into NPs metabolism. In addition to antismash (blue) and central colored copies: seeds (orange) and BBH (red), MI-BiG copies of this family are blue colored and all those leaves close to an MI-BiG mark that do not belong to the central family (red colored) and are not recognized by antiSMASH (cyan) are the EvoMining predictions (green). 
+This example corresponds to the Phosphoglycerate dehydrogenase, the first enzyme from the 3PGA aminoacid pathway. In contrast with the previous non expanded tree, Phosphoglycerate dehydrogenase tree posses an expanded family showing [MI-BiG](https://mibig.secondarymetabolites.org/) evidence that has been recruited multiple times into NPs metabolism. In addition to antismash (blue) and central colored copies: seeds (orange) and BBH (red), [MI-BiG](https://mibig.secondarymetabolites.org/) copies of this family are blue colored and all those leaves close to an [MI-BiG](https://mibig.secondarymetabolites.org/) mark that do not belong to the central family (red colored) and are not recognized by antiSMASH (cyan) are the EvoMining predictions (green). 
   
 [[[https://github.com/nselem/EvoMining/blob/master/images/Expanded.svg|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Expanded.svg)   
   
-On this tree there are also black non colored leaves, this sequences are not BBH of the central database. Black branches could correspond to novel natural products non previously known by MI-BIG or may be diverging into another metabolic destiny. 
+On this tree there are also black non colored leaves, this sequences are not BBH of the central database. Black branches could correspond to novel natural products non previously known by [MI-BIG](https://mibig.secondarymetabolites.org/) or may be diverging into another metabolic destiny. 
 
 Genomic context of selected genes are shown below. Metadata from [RAST](http://rast.nmpdr.org/rast.cgi) functional anotation are displayed on a tooltip when mouseover.  
 

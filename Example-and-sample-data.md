@@ -43,9 +43,11 @@ This example corresponds to the Phosphoglycerate dehydrogenase, the first enzyme
   
 [[[https://github.com/nselem/EvoMining/blob/master/images/Expanded.svg|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Expanded.svg)   
   
-On this tree there are also black non colored leaves, this sequences are not BBH of the central database. Black branches could correspond to novel natural products non previously known by MI-BIG or may be diverging into another metabolic destiny.
+On this tree there are also black non colored leaves, this sequences are not BBH of the central database. Black branches could correspond to novel natural products non previously known by MI-BIG or may be diverging into another metabolic destiny. 
 
-Results are available at the terminal on path  
+Genomic context of selected genes are shown below. Metadata from RAST functional anotation are displayed on a tooltip when mouseover.  
+
+Results are stored at your local directory on the subdirectory  
 `ALL_curado.fasta_MiBIG_DB.faa_los17`  
 
 ## 2 Custom database  

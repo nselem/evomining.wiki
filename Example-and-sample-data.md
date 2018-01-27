@@ -29,7 +29,7 @@ Once the phylogenetic history of an expanded family has been done, after alignme
 [[[https://github.com/nselem/EvoMining/blob/master/images/treeLos17.png|alt="Trees"|height=300px|width=100|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/treeLos17.png)   
   
 ### 6.Visualizing trees  
-Tree visualization integrates zooming and panning when trees are under mouse click. This characteristic allows to perform a detailed tree exploration. Trees are interactive in the sense that leaves can be clicked in and send it to context visualization to compare its genomic contexts. Context visualization displays on a tooltip metadata derived from RAST functional anotation. Trees are scalable vector graph (svg) files that remain available on you local directory.      
+Tree visualization integrates zooming and panning when trees are under mouse click. This characteristic allows to perform a detailed tree exploration. Trees are interactive in the sense that leaves can be clicked in and send it to context visualization to compare its genomic contexts. Context visualization displays on a tooltip metadata derived from [RAST](http://rast.nmpdr.org/rast.cgi) functional anotation. Trees are scalable vector graph (svg) files that remain available on you local directory.      
 
 #### 6.1 Non expanded tree. 
 This is an example of a tree coming from a family that has not been recruited. Phosphoserine aminotransferase the third enzyme from 3PGA aminoacid pathway is present mainly as a single copy on this set of organisms, this family has not been expanded on this example database. Recruitments from MI-BiG are not present on this tree, and there are not experimental evidence from MI-BiG that there are copies of this family devoted to secondary metabolism. Sequences used as seeds on the central-DB are orange colored, Best Bidirectional hits (BBH) of the seeds are red marked. The tree shows a leave marked on cyan, this color corresponds to the optional antiSMASH database, i.e. those copies that has been identified by antiSMASH software as candidate to belong to a BGC.  
@@ -45,7 +45,7 @@ This example corresponds to the Phosphoglycerate dehydrogenase, the first enzyme
   
 On this tree there are also black non colored leaves, this sequences are not BBH of the central database. Black branches could correspond to novel natural products non previously known by MI-BIG or may be diverging into another metabolic destiny. 
 
-Genomic context of selected genes are shown below. Metadata from RAST functional anotation are displayed on a tooltip when mouseover.  
+Genomic context of selected genes are shown below. Metadata from [RAST](http://rast.nmpdr.org/rast.cgi) functional anotation are displayed on a tooltip when mouseover.  
 
 Results are stored at your local directory on the subdirectory  
 `ALL_curado.fasta_MiBIG_DB.faa_los17`  

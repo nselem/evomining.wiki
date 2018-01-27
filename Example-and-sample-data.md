@@ -16,7 +16,7 @@ On a second screen EvoMining requires the e-value required to consider a sequenc
 [[[https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png|alt="Start"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/EvoMiningStartLos17.png)   
   
 ### 3. Visualize expansions heatmap.  
-A heatmap table it is presented to the user. Organisms are distributed on the rows of the table. Each column represents an enzyme family. When an organism has a copy number above the average plus one standard deviation on one particular enzyme family, the correspondent square is filled in red, representing an expansion of that enzyme family on that particular organism. Once the heatmap is finished, continue to the search of genes of the family that has been recruited onto natural product biosynthetic gene clusters, press the submit button.   
+A heatmap table is presented to the user once the expanded family has been gathered. Organisms are distributed on the rows of the table. Each column represents an enzyme family. When an organism has a copy number above the average plus one standard deviation on one particular enzyme family, the correspondent square is filled in red, representing an expansion of that enzyme family on that particular organism. Once the heatmap is finished, continue to the search of genes of the family that has been recruited onto natural product biosynthetic gene clusters, press the submit button.   
 [[[https://github.com/nselem/EvoMining/blob/master/images/HeatplotLos17.png|alt="HeatPlot"|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/HeatplotLos17.png)   
   
 

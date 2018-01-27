@@ -64,7 +64,7 @@ Input sample data contains:
    
 - Open a terminal and place your self on a local directory.  
 `$ cd </path/to/mydirectory>  `  
-On the terminal prompt the starting character is `$` on the docker prompt the starting char is `#`.  
+On the local prompt the starting character is `$` on the docker prompt is `#`.  
   
 - Start EvoMining docker image.  
 `$ docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`  

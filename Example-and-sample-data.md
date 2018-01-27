@@ -32,8 +32,7 @@ Once the phylogenetic history of an expanded family has been done, after alignme
   
 ### 6.Visualizing trees  
 #### 6.1 Non expanded tree. 
-This is an example of a tree coming from a family that is non recruited.   
-This family is >3PGA_AMINOACIDS|1|Phosphoglycerate_dehydrogenase_1|Cglu
+This is an example of a tree coming from a family that has not been recruited. Phosphoglycerate dehydrogenase the first enzyme from the 3PGA aminoacid pathway is present mainly as a single copy on this set of organisms, this family has not been expanded on this example database. Recruitments from MI-BiG are not present on this tree, and there are not indications that there are copies of this family devoted to secondary metabolism. On orange are marked the sequences used as seeds on the central-DB, on red are Best Bidirection hits of the seeds. Tehre is a leave marked on cyan, this color corresponds to the optional antiSMASH database, to distinguish between those copies that has been marked by antiSMASH software as candidate to belong to a BGC  .  
    
 [[[https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.svg|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.svg)   
 

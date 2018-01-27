@@ -75,7 +75,7 @@ At this time the local directory `/path/to/mydirectory` and docker directory `/v
 
 - Start EvoMining with non default databases   
 `# perl startEvoMining.pl -g los17  -c central-DB.fasta -n  natural-DB.fasta  -r los17Rast.ids`  
-This command starts EvoMining using as central-DB the file central-DB.fasta, as natural-DB natural-DB.fasta and as genome DB the genomes contained on the directory los17. It also needs the los17Rast.ids that containes for each genome its name and its corresponding RAST id.   
+This command starts EvoMining using as central-DB the file central-DB.fasta, as natural-DB natural-DB.fasta and as genome DB the genomes contained on the directory los17. It also needs the file los17Rast.ids that containes for each genome its name and its corresponding RAST id. To know more about how to construct you own databases conult [[Databases Conformation]]  
 
 - EvoMining browser   
 Open EvoMining web interface and follow the steps as on the prior example.  

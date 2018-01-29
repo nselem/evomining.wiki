@@ -39,8 +39,12 @@ Currently using MiBig database http://mibig.secondarymetabolites.org/
 [natural-DB](https://github.com/nselem/EvoMining/blob/master/databases/natural-DB)  
   
 ## Genomic DB  
+Actinobacteria database and RastIds files is available at Zenodo:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.1162336.svg)](https://doi.org/10.5281/zenodo.1162336)
+
 [Rast Ids]()  
 Download the full Actinobacteria genomic DB and add you genome at the end  
+
 []()  
 evomining  
 SzbLaft1  

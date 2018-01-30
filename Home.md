@@ -1,7 +1,7 @@
 ![EvoMining.image](https://github.com/nselem/EvoDivMet/blob/master/IMAGES/EvominingTree.png)
     
 # EvoMining 
-EvoMining is a functional phylogenomics method for identification of expanded, repurposed enzyme families, with the potential to catalyze new conversions in natural product biosynthesis. EvoMining software is a standalone tool distributed as a docker image developed by the Evolution of metabolic diversity lab (EvoDivMet).  
+EvoMining is a functional phylogenomics method for identification of expanded, repurposed enzyme families, with the potential to catalyze new conversions in natural product biosynthesis. EvoMining software is a standalone tool distributed as a docker image developed by the Evolution of metabolic diversity lab (EvoDivMet). EvoMining docker image has been tested on Ubuntu 14 and Mac OS 10.13.1.  
     
 
 ## Usage  

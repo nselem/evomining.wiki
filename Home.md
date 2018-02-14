@@ -34,7 +34,7 @@ Kim, Hyun Uk, Kai Blin, Sang Yup Lee, and Tilmann Weber. 2017. “[Recent Develo
  `docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`
   
 ### 2 Run EvoMining on the docker container  
-`perl startevomining -g mygenomes -r myRastIds`    
+`perl startEvomining -g mygenomes -r myRastIds`    
   
 ### 3 View your results  
 If you are running EvoMining on your local machine.   

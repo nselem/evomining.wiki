@@ -29,7 +29,7 @@ querynumber a unique consecutive identifier.
 Organism name or comment.  
 
 #### Example  
->3PGA_AMINOACIDS|1|Phosphoglyceratedehydrogenase1|Cglu  
+>3PGA_AMINOACIDS|1|Phosphoglyceratedehydrogenase_1|Cglu  
 
 EvoMining curated [Actinobacteria central-DB](https://github.com/nselem/EvoMining/blob/master/databases/central-DB-Actinobacteria) is available. This central-DB contains enzymes from 9 metabolic subsystems.  
 get the Actinobacteria central DB by `wget https://github.com/nselem/EvoMining/blob/master/databases/central-DB-Actinobacteria`  

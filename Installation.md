@@ -3,7 +3,7 @@
 ## EvoMining Installation guide
 
 1. Install docker engine   
-2. Download nselem/newevomining docker image  
+2. Download nselem/evomining docker image  
 3. Run EvoMining    
 
 Follow the steps, and type the commands into your terminal, do not type $.  
@@ -36,16 +36,16 @@ Test your docker engine with the command:
   
 ### 2 Download EvoMining images from DockerHub  
 Pull evomining docker image from dockerHub with the following command:   
-`$ docker pull nselem/newevomining:latest  `    
+`$ docker pull nselem/evomining:latest  `    
   
 ##### Important    
-`docker pull ` may be slow depending on your internet connection, at this step nselem/newevomining docker-image is being downloaded. Pull is run only once to download EvoMining images.
+`docker pull ` may be slow depending on your internet connection, at this step nselem/evomining docker-image is being downloaded. Pull is run only once to download EvoMining images.
 
 It is posible to check that EvoMining images is installed by typing:  
 `$ docker images`    
 > REPOSITORY           |TAG           |IMAGE ID        |CREATED       |SIZE     |
 >----------------------|--------------|----------------|--------------|---------|
-> nselem/newevomining  | latest       |  954ca43b8a23  |4 months ago  | 2.58GB  |
+> nselem/evomining  | latest       |  954ca43b8a23  |4 months ago  | 2.58GB  |
    
 ---   
    
@@ -53,7 +53,7 @@ It is posible to check that EvoMining images is installed by typing:
 
 ### 3.1 Run evomining image
 Place yourself at your working directory.    
- `$ docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`
+ `$ docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/evomining:latest /bin/bash`
 
 ### 3.2 Set databases  
 Initialize EvoMining pipeline on the interactive shell of the EvoMining docker image.  

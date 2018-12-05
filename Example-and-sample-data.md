@@ -51,35 +51,42 @@ Results are stored at your local directory on the subdirectory
 `ALL_curado.fasta_MiBIG_DB.faa_los17`  
 
 ## 2 Custom database  
-This part explains how to use databases introduced by the user, for that purpose this [sample data](https://github.com/nselem/EvoMining/tree/master/example) will be used. There is no need to download the data because they are already included at the EvoMining docker.  
-
+This part explains how to use databases introduced by the user, for that purpose this [sample data](https://zenodo.org/record/1219709/files/SampleData.tar.gz?download=1) will be used. 
+- Open a terminal and place your self on a local directory.  
+`$ cd </path/to/mydirectory>  `  
+On the local prompt the starting character is `$` on the docker prompt is `#`. 
+Get data:  
+`wget https://zenodo.org/record/1219709/files/SampleData.tar.gz?download=1`  
 Input sample data contains:  
   
 |File            |Description                               |  
 |----------------|------------------------------------------|  
-|los17           | Directory with the genome database       |  
-|los17Rast.ids   | Tab separated File with genome Names/Ids |  
+|Genome-DB       | Directory with the genome database       |  
+|Rast.ids        | Tab separated File with genome Names/Ids |  
 |central-DB.fasta| Central database file (fasta)            |  
 |natural-DB.fasta| Natural products database                |  
    
-- Open a terminal and place your self on a local directory.  
-`$ cd </path/to/mydirectory>  `  
-On the local prompt the starting character is `$` on the docker prompt is `#`.  
-  
+Users data:  
+If you have genomes annotated in RAST, first add your genome To the RAST ID file  
+Image image  
+then add the aminoacids (JobId.faa) and table_txt (JobId.txt) files to the Genome-DB directory.  
+Figure  
+To download and upload Rast files in batch cehck my Rast docker image.  
+
 - Start EvoMining docker image.  
 `$ docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`  
 
 At this time the local directory `/path/to/mydirectory` and docker directory `/var/www/html/EvoMining/exchange`  are shared.   
 
 - Move the sample data from the EvoMining docker into your local machine directory:  
-`# cp -r /var/www/html/EvoMining/example/* /var/www/html/EvoMining/exchange/.`   
 
 -Check that the data are correctly at your directory  
 `$ ls /path/to/mydirectory` 
-> central-DB.fasta  los17  los17Rast.ids  natural-DB.fasta
+
+> Genome-DB Rast.ids  natural-DB.fasta
 
 - Start EvoMining with non default databases   
-`# perl startEvoMining.pl -g los17  -c central-DB.fasta -n  natural-DB.fasta  -r los17Rast.ids`  
+`# perl startEvoMining.pl -g Genome-DB  -c central-DB.fasta -n  natural-DB.fasta  -r Rast.ids`  
 This command starts EvoMining using as central-DB the file central-DB.fasta, as natural-DB natural-DB.fasta and as genome DB the genomes contained on the directory los17. It also needs the file los17Rast.ids that containes for each genome its name and its corresponding RAST id. To know more about how to construct you own databases consult [[Databases Conformation]]  
 
 - EvoMining browser   

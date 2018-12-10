@@ -80,7 +80,7 @@ Input sample data contains:
 |natural-DB.fasta| Natural products database                |  
 
 and should look like:  
-[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png)  
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png|height=100px|width=200|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png)  
 
 Genome Database:  
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png) 

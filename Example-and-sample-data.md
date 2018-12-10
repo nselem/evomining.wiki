@@ -36,14 +36,14 @@ Tree visualization integrates zooming and panning when trees are under mouse cli
 #### 6.1 Non expanded tree. 
 This is an example of a tree coming from a family that has not been recruited. Phosphoserine aminotransferase the third enzyme from 3PGA aminoacid pathway is present mainly as a single copy on this set of organisms, this family has not been expanded on this example database. Recruitments from [MI-BiG](https://mibig.secondarymetabolites.org/) are not present on this tree, and there are not experimental evidence from [MI-BiG](https://mibig.secondarymetabolites.org/) that there are copies of this family devoted to secondary metabolism. Sequences used as seeds on the central-DB are orange colored, Best Bidirectional hits (BBH) of the seeds are red marked. The tree shows a leave marked on cyan, this color corresponds to the optional antiSMASH database, i.e. those copies that has been identified by antiSMASH software as candidate to belong to a BGC.  
    
-[[[https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.svg|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.svg)   
+[[[https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.svg|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.png)   
 
 Metadata like organism name and gene id are displayed on tree leaves when mouseover. 
 
 #### 6.2  Expanded tree  
 This example corresponds to the Phosphoglycerate dehydrogenase, the first enzyme from the 3PGA aminoacid pathway. In contrast with the previous non expanded tree, Phosphoglycerate dehydrogenase tree posses an expanded family showing [MI-BiG](https://mibig.secondarymetabolites.org/) evidence that has been recruited multiple times into NPs metabolism. In addition to antismash (blue) and central colored copies: seeds (orange) and BBH (red), [MI-BiG](https://mibig.secondarymetabolites.org/) copies of this family are blue colored and all those leaves close to an [MI-BiG](https://mibig.secondarymetabolites.org/) mark that do not belong to the central family (red colored) and are not recognized by antiSMASH (cyan) are the EvoMining predictions (green). 
   
-[[[https://github.com/nselem/EvoMining/blob/master/images/Expanded.svg|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Expanded.svg)   
+[[[https://github.com/nselem/EvoMining/blob/master/images/Expanded.svg|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/ExpandedTree.png)   
   
 On this tree there are also black non colored leaves, this sequences are not BBH of the central database. Black branches could correspond to novel natural products non previously known by [MI-BIG](https://mibig.secondarymetabolites.org/) or may be diverging into another metabolic destiny. 
 

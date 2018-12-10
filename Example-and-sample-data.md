@@ -54,8 +54,10 @@ Results are stored at your local directory on the subdirectory
 
 ## 2 Custom database  
 This part explains how to use databases introduced by the user, for that purpose this [sample data](https://zenodo.org/record/1219709/files/SampleData.tar.gz?download=1) will be used. 
+  
 - Open a terminal and place your self on a local directory.  
-`$ cd </path/to/mydirectory>  `  
+`$ cd </path/to/mydirectory>  `    
+  
 On the local prompt the starting character is `$` on the docker prompt is `#`. 
 Get data:  
 `wget https://zenodo.org/record/1219709/files/SampleData.tar.gz?download=1`  

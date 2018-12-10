@@ -60,7 +60,8 @@ This part explains how to use databases introduced by the user, for that purpose
   
 On the local prompt the starting character is `$` on the docker prompt is `#`. 
 Get data:  
-`wget https://zenodo.org/record/1219709/files/SampleData.tar.gz?download=1`  
+`curl https://zenodo.org/record/1219709/files/SampleData.tar.gz?download=1 > SampleData.tar.gz  && tar -xzf SampleData.tar.gz`  
+  
 Input sample data contains:  
   
 |File            |Description                               |  
@@ -73,8 +74,12 @@ Input sample data contains:
 Users data:  
 If you have genomes annotated in RAST, first add your genome To the RAST ID file  
 Image image  
+
 then add the aminoacids (JobId.faa) and table_txt (JobId.txt) files to the Genome-DB directory.  
 Figure  
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/RastIdsUpdate.png|alt="NP"|height=300px|width=10%]]](https://raw.githubusercontent.com/nselem/evomining/master/images/RastIdsUpdate.png)   
+
+
 To download and upload Rast files in batch cehck my Rast docker image.  
 
 - Start EvoMining docker image.  

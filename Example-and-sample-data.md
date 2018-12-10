@@ -54,7 +54,7 @@ On this tree there are also non colored leaves, this sequences are not BBH of th
 
 Genomic context of selected genes are shown below. Metadata from [RAST](http://rast.nmpdr.org/rast.cgi) functional anotation are displayed on a tooltip when mouseover.  
 
-Trees are compatible with MicroReact svg and nwk EvoMining output can be uploaded to MicroReact to obtain visualization like this [MicroeReact EvoMining example](https://microreact.org/project/SydjaZVNQ?tt=cr  )
+Trees are compatible with MicroReact svg and nwk EvoMining output can be uploaded to MicroReact to obtain visualization like this [MicroReact EvoMining example](https://microreact.org/project/SydjaZVNQ?tt=cr  )
 
 
 Results are stored at your local directory on the subdirectory  

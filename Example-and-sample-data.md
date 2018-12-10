@@ -89,7 +89,7 @@ Users data:
 If you have genomes annotated in RAST, first add your genome To the RAST ID file  
 then add the aminoacids (JobId.faa) and table_txt (JobId.txt) files to the Genome-DB directory.  
 
-[[[https://raw.githubusercontent.com/nselem/evomining/master/images/RastIdsUpdate.png|alt="NP"|height=300px|width=10%]]](https://raw.githubusercontent.com/nselem/evomining/master/images/RastIdsUpdate.png)   
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/UpdateRast.png|alt="NP"|height=300px|width=10%]]](https://raw.githubusercontent.com/nselem/evomining/master/images/UpdateRast.png)   
 
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png) 
 

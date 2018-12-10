@@ -78,21 +78,21 @@ Input sample data contains:
 |Rast.ids        | Tab separated File with genome Names/Ids |  
 |central-DB.fasta| Central database file (fasta)            |  
 |natural-DB.fasta| Natural products database                |  
+
+and should look like:  
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png)  
+
+Genome Database:  
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png) 
    
 Users data:  
 If you have genomes annotated in RAST, first add your genome To the RAST ID file  
-Image image  
-
 then add the aminoacids (JobId.faa) and table_txt (JobId.txt) files to the Genome-DB directory.  
-Figure  
+
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/RastIdsUpdate.png|alt="NP"|height=300px|width=10%]]](https://raw.githubusercontent.com/nselem/evomining/master/images/RastIdsUpdate.png)   
-
-
-[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png) 
 
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png) 
 
-[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png) 
  
 To download and upload Rast files in batch cehck my Rast docker image.  
 

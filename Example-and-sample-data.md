@@ -101,7 +101,7 @@ In the first column add the Job Id, in the second column the genome Id and in th
 To download and upload Rast files in batch check my [Rast docker image](https://github.com/nselem/myrast).  
 
 - Start EvoMining docker image.  
-`$ docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`  
+`$ docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/evomining:latest /bin/bash`  
 
 At this time the local directory `/path/to/mydirectory/SampleData` and docker directory `/var/www/html/EvoMining/exchange`  are shared.   
 
@@ -121,5 +121,5 @@ In your browser got to
 
 - Results  
 Results e.g. trees and alignments will be stored at `/path/to/mydirectory` on the directory:  
-`<central-DB>/<natural-DB>/<genome-DB>  `  on this case this information correspondes to:    
+`<central-DB>/<natural-DB>/<genome-DB>  `  on this case this information corresponds to:    
 `central-DB.fasta_natural-DB.fasta_los17`  

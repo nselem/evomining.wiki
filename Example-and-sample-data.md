@@ -36,7 +36,7 @@ Tree visualization integrates zooming and panning when trees are under mouse cli
 #### 6.1 Non expanded tree. 
 This is an example of a tree coming from a family that has not been recruited. Phosphoserine aminotransferase the third enzyme from 3PGA aminoacid pathway is present mainly as a single copy on this set of organisms, this family has not been expanded on this example database. Recruitments from [MI-BiG](https://mibig.secondarymetabolites.org/) are not present on this tree, and there are not experimental evidence from [MI-BiG](https://mibig.secondarymetabolites.org/) that there are copies of this family devoted to secondary metabolism. Sequences used as seeds on the central-DB are orange colored, Best Bidirectional hits (BBH) of the seeds are red marked. The tree shows a leave marked on cyan, this color corresponds to the optional antiSMASH database, i.e. those copies that has been identified by antiSMASH software as candidate to belong to a BGC.  
    
-[[[https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.png|height=300px|width=300|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.png)   
+[[[https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.png|height=400px|width=400|style=center]]](https://github.com/nselem/EvoMining/blob/master/images/Nonexpanded.png)   
 
 Metadata like organism name and gene id are displayed on tree leaves when mouseover. 
 
@@ -45,13 +45,7 @@ This example corresponds to the Phosphoglycerate dehydrogenase, the first enzyme
   
 [[[https://github.com/nselem/evomining/blob/master/images/ExpandedTree.png|height=300px|width=300|style=center]]](https://github.com/nselem/evomining/blob/master/images/ExpandedTree.png)   
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/Expanded.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Expanded.png) 
-
-[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png) 
-
-[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png) 
-
-[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png) 
-  
+ 
 On this tree there are also black non colored leaves, this sequences are not BBH of the central database. Black branches could correspond to novel natural products non previously known by [MI-BIG](https://mibig.secondarymetabolites.org/) or may be diverging into another metabolic destiny. 
 
 Genomic context of selected genes are shown below. Metadata from [RAST](http://rast.nmpdr.org/rast.cgi) functional anotation are displayed on a tooltip when mouseover.  
@@ -88,6 +82,12 @@ Figure
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/RastIdsUpdate.png|alt="NP"|height=300px|width=10%]]](https://raw.githubusercontent.com/nselem/evomining/master/images/RastIdsUpdate.png)   
 
 
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png) 
+
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png) 
+
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png) 
+ 
 To download and upload Rast files in batch cehck my Rast docker image.  
 
 - Start EvoMining docker image.  

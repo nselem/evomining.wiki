@@ -92,32 +92,32 @@ If you have genomes annotated in RAST that you whish to add to the database, fir
 
 1) Update Rast ids file:  
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/UpdateRast.png|alt="NP"|height=300px|width=10%]]](https://raw.githubusercontent.com/nselem/evomining/master/images/UpdateRast.png)   
-In the first column add the Job Id, in the second column the genome Id and in the third column your organisms name (red squared), at the end add an identification label (blue squared). The identification label is to prevent to organisms with the same name.  
+In the first column add the Job Id, in the second column the genome Id and in the third column your organisms name (red squared), at the end add an identification label (blue squared). The identification label is to prevent to organisms with the same name. Columns must be tab separated.   
 
 2) Add your genome fasta and annotations files to the Genome Database directory:   
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png|height=100px|width=200|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png) 
 
  
-To download and upload Rast files in batch cehck my Rast docker image.  
+To download and upload Rast files in batch check my [Rast docker image](https://github.com/nselem/myrast).  
 
 - Start EvoMining docker image.  
 `$ docker run -i -t -v $(pwd):/var/www/html/EvoMining/exchange -p 80:80 nselem/newevomining:latest /bin/bash`  
 
-At this time the local directory `/path/to/mydirectory` and docker directory `/var/www/html/EvoMining/exchange`  are shared.   
+At this time the local directory `/path/to/mydirectory/SampleData` and docker directory `/var/www/html/EvoMining/exchange`  are shared.   
 
-- Move the sample data from the EvoMining docker into your local machine directory:  
-
--Check that the data are correctly at your directory  
-`$ ls /path/to/mydirectory` 
-
-> Genome-DB Rast.ids  natural-DB.fasta
-
+- Run EvoMining  
+- Start EvoMining with non default databases   
+`# perl startEvoMining.pl `  
+This command runs default EvoMining databases  
+  
 - Start EvoMining with non default databases   
 `# perl startEvoMining.pl -g Genome-DB  -c central-DB.fasta -n  natural-DB.fasta  -r Rast.ids`  
-This command starts EvoMining using as central-DB the file central-DB.fasta, as natural-DB natural-DB.fasta and as genome DB the genomes contained on the directory los17. It also needs the file los17Rast.ids that containes for each genome its name and its corresponding RAST id. To know more about how to construct you own databases consult [[Databases Conformation]]  
+This command starts EvoMining using as central-DB the file central-DB.fasta, as natural-DB natural-DB.fasta and as genome DB the genomes contained on the directory Genome-DB. It also needs the file Rast.ids described previously. To know more about how to construct you own databases consult [[Databases Conformation]]  
 
 - EvoMining browser   
 Open EvoMining web interface and follow the steps as on the prior example.  
+In your browser got to  
+`localhost:/`  
 
 - Results  
 Results e.g. trees and alignments will be stored at `/path/to/mydirectory` on the directory:  

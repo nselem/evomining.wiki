@@ -79,9 +79,9 @@ Input sample data contains:
 |Genome-DB       | Directory with the genome database       |  
 |Rast.ids        | Tab separated File with genome Names/Ids |  
 |central-DB.fasta| Central database file (fasta)            |  
-|natural-DB.fasta| Natural products database                |  
+
+  the directory should look as follows:  
   
-the directory should look as follows:  
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png|height=100px|width=200|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png)  
 
 The content of the Genome Database directory must be two file per genome, the aminoacids fasta file (faa) and the annotations file (txt), bot using the name of the RAST JobId:  

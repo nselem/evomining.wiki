@@ -111,15 +111,18 @@ At this time the local directory `/path/to/mydirectory/SampleData` and docker di
 This command runs default EvoMining databases  
   
 - Start EvoMining with non default databases   
-`# perl startEvoMining.pl -g Genome-DB  -c central-DB.fasta -n  natural-DB.fasta  -r Rast.ids`  
+`# perl startEvoMining.pl -g Genome-DB  -c central-DB.fasta -r Rast.ids`  
 This command starts EvoMining using as central-DB the file central-DB.fasta, as natural-DB natural-DB.fasta and as genome DB the genomes contained on the directory Genome-DB. It also needs the file Rast.ids described previously. To know more about how to construct you own databases consult [[Databases Conformation]]  
+
+The natural products database may also be modified. To run EvoMining with a new natural products DB use:  
+`# perl startEvoMining.pl -g Genome-DB  -c central-DB.fasta -r Rast.ids -n natural-DB`  
 
 - EvoMining browser   
 Open EvoMining web interface and follow the steps as on the prior example.  
 In your browser got to  
-`localhost:/`  
+`http://localhost/EvoMining/html/index.html`  
 
 - Results  
-Results e.g. trees and alignments will be stored at `/path/to/mydirectory` on the directory:  
-`<central-DB>/<natural-DB>/<genome-DB>  `  on this case this information corresponds to:    
-`central-DB.fasta_natural-DB.fasta_los17`  
+Results e.g. trees (nwk), alignments, and metadadta tables (cvs) will be stored in the directory:  
+`<central-DB>/<natural-DB>/<genome-DB>  `  in this case this information corresponds to:    
+`central-DB.fasta_MiBIG_DB.faa_Genome-DB`  

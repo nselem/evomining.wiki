@@ -44,6 +44,7 @@ Metadata like organism name and gene id are displayed on tree leaves when mouseo
 This example corresponds to the Phosphoglycerate dehydrogenase, the first enzyme from the 3PGA aminoacid pathway. In contrast with the previous non expanded tree, Phosphoglycerate dehydrogenase tree posses an expanded family showing [MI-BiG](https://mibig.secondarymetabolites.org/) evidence that has been recruited multiple times into NPs metabolism. In addition to antismash (blue) and central colored copies: seeds (orange) and BBH (red), [MI-BiG](https://mibig.secondarymetabolites.org/) copies of this family are blue colored and all those leaves close to an [MI-BiG](https://mibig.secondarymetabolites.org/) mark that do not belong to the central family (red colored) and are not recognized by antiSMASH (cyan) are the EvoMining predictions (green). 
   
 [[[https://github.com/nselem/evomining/blob/master/images/ExpandedTree.png)|height=300px|width=300|style=center]]](https://github.com/nselem/evomining/blob/master/images/ExpandedTree.png)   
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Expanded.png)|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Expanded.png) 
   
 On this tree there are also black non colored leaves, this sequences are not BBH of the central database. Black branches could correspond to novel natural products non previously known by [MI-BIG](https://mibig.secondarymetabolites.org/) or may be diverging into another metabolic destiny. 
 

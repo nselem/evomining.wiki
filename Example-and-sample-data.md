@@ -47,7 +47,7 @@ This example corresponds to the Phosphoglycerate dehydrogenase, the first enzyme
 [[[https://github.com/nselem/evomining/blob/master/images/ExpandedTree.png|height=400px|width=400|style=center]]](https://github.com/nselem/evomining/blob/master/images/ExpandedTree.png)   
 
 #### EvoMining trees in MicroReact  
-[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Expanded.png|height=500px|width=500|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Expanded.png) 
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Expanded.png|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Expanded.png) 
 
 
 On this tree there are also non colored leaves, this sequences are not BBH of the central database. Black branches could correspond to novel natural products non previously known by [MI-BIG](https://mibig.secondarymetabolites.org/) or may be diverging into another metabolic destiny. 

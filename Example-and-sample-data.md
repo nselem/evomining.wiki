@@ -83,7 +83,7 @@ and should look like:
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png|height=100px|width=200|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png)  
 
 Genome Database:  
-[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png) 
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png|height=400px|width=400|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png) 
    
 Users data:  
 If you have genomes annotated in RAST, first add your genome To the RAST ID file  
@@ -91,7 +91,7 @@ then add the aminoacids (JobId.faa) and table_txt (JobId.txt) files to the Genom
 
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/UpdateRast.png|alt="NP"|height=300px|width=10%]]](https://raw.githubusercontent.com/nselem/evomining/master/images/UpdateRast.png)   
 
-[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png|height=300px|width=300|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png) 
+[[[https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png|height=100px|width=200|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png) 
 
  
 To download and upload Rast files in batch cehck my Rast docker image.  

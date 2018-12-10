@@ -69,6 +69,8 @@ This part explains how to use databases introduced by the user, for that purpose
 On the local prompt the starting character is `$` on the docker prompt is `#`. 
 Get data:  
 `curl https://zenodo.org/record/1219709/files/SampleData.tar.gz?download=1 > SampleData.tar.gz  && tar -xzf SampleData.tar.gz`  
+and go inside Sample data directory:  
+`$ cd SampleData  `  
   
 Input sample data contains:  
   
@@ -78,19 +80,21 @@ Input sample data contains:
 |Rast.ids        | Tab separated File with genome Names/Ids |  
 |central-DB.fasta| Central database file (fasta)            |  
 |natural-DB.fasta| Natural products database                |  
-
-and should look like:  
+  
+the directory should look as follows:  
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png|height=100px|width=200|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Example-data.png)  
 
-Genome Database:  
+The content of the Genome Database directory must be two file per genome, the aminoacids fasta file (faa) and the annotations file (txt), bot using the name of the RAST JobId:  
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png|height=400px|width=400|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Genome_DB.png) 
    
 Users data:  
-If you have genomes annotated in RAST, first add your genome To the RAST ID file  
-then add the aminoacids (JobId.faa) and table_txt (JobId.txt) files to the Genome-DB directory.  
+If you have genomes annotated in RAST that you whish to add to the database, first add your genome to the Rast.Ids file and then add the aminoacids (JobId.faa) and table_txt (JobId.txt) files to the Genome-DB directory.  
 
+1) Update Rast ids file:  
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/UpdateRast.png|alt="NP"|height=300px|width=10%]]](https://raw.githubusercontent.com/nselem/evomining/master/images/UpdateRast.png)   
+In the first column add the Job Id, in the second column the genome Id and in the third column your organisms name (red squared), at the end add an identification label (blue squared). The identification label is to prevent to organisms with the same name.  
 
+2) Add your genome fasta and annotations files to the Genome Database directory:   
 [[[https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png|height=100px|width=200|style=center]]](https://raw.githubusercontent.com/nselem/evomining/master/images/Add_Genomes.png) 
 
  

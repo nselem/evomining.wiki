@@ -68,10 +68,10 @@ Or follow the example tutorial.
 ### 3.3 View your results  
 Open EvoMining web interface and follow the steps until the tree visualization.  
 If you are running EvoMining on your local machine using Ubuntu.   
-`http://localhost/html/EvoMining/index.html`   
+`http://localhost/EvoMining/html/index.html`   
    
 or, if you are running EvoMining on a remote machine using Ubuntu.   
-`http://<yourip>/html/EvoMining/index.html`  
+`http://<yourip>/EvoMining/html/index.html`  
 
 Or if you are running EvoMining on your local machine using MacOS:   
   `http://127.0.0.1/EvoMining/html/index.html`

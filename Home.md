@@ -38,10 +38,10 @@ Kim, Hyun Uk, Kai Blin, Sang Yup Lee, and Tilmann Weber. 2017. “[Recent Develo
   
 ### 3 View your results  
 If you are running EvoMining on your local machine.   
-`http://localhost/html/EvoMining/index.html`   
+`http://localhost/EvoMining/html/index.html`   
    
 or, if you are running EvoMining on a remote machine.   
-`http://yourip/html/EvoMining/index.html`  
+`http://yourip/EvoMining/html/index.html`  
 and follow EvoMining web interface steps.  
 
 

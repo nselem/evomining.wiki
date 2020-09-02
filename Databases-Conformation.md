@@ -51,3 +51,16 @@ SzbLaft1
 
 ## antiSMASH DB (optional)  
 [antiSMASH DB](https://github.com/nselem/EvoMining/blob/master/databases/antiSMASH-DB)
+antiSMASH database contains information about the genes related with the secondary metabolism according to the annotation of the program antiSMASH (https://antismash.secondarymetabolites.org/#!/start). The use of this database may help you in your analyses, since BGCs predicted by this tool will be colored in the final tree of the EvoMining pipeline. 
+
+In order to construct this database, it is needed to firstly annotate your genomes with antiSMASH. It does not matter whether you use the web or the local version of the program. The following steps have been tested with the output of the version 5 of antiSMASH. It is possible that the output of previous antiSMASH versions need some extra step. 
+
+The input for antiSMASH should be the genome in .gbk format and should be labelled with the Job ID (e.g. 81925.gbk). antiSMASH will generate an output folder for each genome containing all the BGCs predicted with their annotations. In the web version you can download this folder with the option “Download”, at the top of the webpage. 
+
+Once you have all the output folders within the same directory, you will need to execute the script [antiSMASH_DB.pl](https://github.com/nselem/evomining/blob/master/cgi-bin/antiSMASH_DB.pl)
+as follows:  `perl antiSMASH_DB.pl > antiSMASH_DB` 
+Then, a file called antiSMASH_DB will be generated. This is a tab delimited file which contains the following information: the first column will contain the RAST Job IDs of the genomes. The second column will be the genome ID followed by the gene (peg) ID (e.g. 6666666.285189.145, where “145” is the ID of this gene). The third column gives information about the type of BGC predicted. The fourth column will be the name of the different BGC.gbk files produced by antiSMASH. 
+
+![antiSMASH-DB](https://github.com/nselem/EvoMining/blob/master/images/antiSMASH-DB.png) 
+
+Place this file in the working directory and execute EvoMining with the flag `-a antiSMASH_DB`

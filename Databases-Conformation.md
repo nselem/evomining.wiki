@@ -13,10 +13,18 @@ EvoMining inputs are: (1) a custom genomic database (genomic-DB), (2) a central 
 Currently using MiBig database http://mibig.secondarymetabolites.org/  
 [natural-DB](https://github.com/nselem/EvoMining/blob/master/databases/natural-DB)
 
-Natural products DB contains enzyme that belong to a biosynthetic pathway of any metabolic pathway of interest. Natural products DB must contain a fasta file format with a special header and a one-line protein sequence as in the example above
+Natural products DB contain enzymes that belong to a biosynthetic pathway of any metabolic pathway of interest. Natural products DB must contain a fasta file format with a special header and a one-line protein sequence as in the example above
+
 Central paths headers:  
-`>BGC0000001_AADALKB
-MNAPVHVDQNFEEVINAARSMREIDRKRYLWMISPALPVIGIGILAGYQFSPRPIKKIFALGGPIVLHIIIPVIDTIIGKDASNPTSEEIKQLENDPY `
+
+`>BGC0000001_AADALKB`
+
+`MNAPVHVDQNFEEVINAARSMREIDRKRYLWMISPALPVIGIGILAGYQFSPRPIKKIFALGGPIVLHIIIPVIDTIIGKDASNPTSEEIKQLENDPY`
+
+A multi-line fasta can correct to a single-line fasta with the next script:
+
+`sed ':a;N;$!ba;s/\n/\t/g' file_to_correct | sed 's/\t/\n/' | sed ':a;N;$!ba;s/\t//g' > corrected_file `
+
 
 
 #### SUBSYSTEM    

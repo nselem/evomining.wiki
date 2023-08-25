@@ -13,8 +13,9 @@ Initialize EvoMining with custom genome, natural products and central pathways d
 Blast outputs:  
 pscp<CentralDB>.blast  Conserved-Enzymes DB as queries vs Genomes as database    
 vuelta<CentralDB>.blast  GenomesDB as queries vs Conserved-EnzymesDB database      
-Processed blast outputs:  
-├── pscplos17.blast.uniq    #Finds best Hit of Conserved-Enzymes from file pscp<CentralDB>.blast                                                                                                                      ├── vueltalos17.blast.bbh   #  Only Best Bidirectional Hits                                                                                                                    └── vueltalos17.blast.uniq  #Finds Best Hit of Genomes as queries vs Conserved-EnzymesDB database from file vuelta<CentralDB>.blast
+Processed blast outputs:    
+├── pscplos17.blast.uniq    Finds best Hit of Conserved-Enzymes from file pscp<CentralDB>.blast                                                                                                                      ├── vueltalos17.blast.bbh   Only Best Bidirectional Hits                                                                                                                      └── vueltalos17.blast.uniq  Finds Best Hit of Genomes as queries vs Conserved-EnzymesDB database from file  
+ vuelta<CentralDB>.blast
   
 #### reparaHEADER.pl  
 Blastp to detect expanded families from central pathways on the genome DB provided.  
